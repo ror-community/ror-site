@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "env -u npm_config_cache_dir npm ci --no-audit --no-fund",
+  "images": {
+    "sizes": [320, 640, 960, 1280, 1920, 2560, 3840],
+    "qualities": [75],
+    "formats": ["image/avif", "image/webp"],
+    "localPatterns": [{ "pathname": "^/img/.*$", "search": "" }]
+  },
+  "routes": [
+    {
+      "src": "^/img/(.+)$",
+      "has": [{ "type": "query", "key": "w", "value": "^(?:320|640|960|1280|1920|2560|3840)$" }],
+      "dest": "/_vercel/image?url=/img/$1&q=75"
+    }
+  ]
+}
