@@ -20,6 +20,10 @@ crosspost = "https://www.rrids.org/news/2024/11/26/understanding-rrid-and-ror-fo
 
 This blog post explores the difference between "core facilities" in RRID and "facilities" in ROR and provides guidance for those who run facilities on how to effectively use these identifiers.
 
+{{< callout color="green" >}}
+See also French, A., & Bandrowski, A. (2026). RRID and ROR: A Concise Guide for Facility Managers. Zenodo. https://doi.org/10.5281/zenodo.22690817
+{{< /callout >}} 
+
 ## What is RRID and what is its scope? 
 
 RRIDs (Research Resource Identifiers) help identify a wide variety of resources which are **inputs to experiments**, especially biomedical experiments. Examples of resources identified by RRID:
