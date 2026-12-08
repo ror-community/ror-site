@@ -16,7 +16,7 @@ doi = "https://doi.org/10.71938/r7ar-eq11"
 crosspost = "https://www.rrids.org/news/2024/11/26/understanding-rrid-and-ror-for-facilities"
 +++ 
 
-{{< figure src="/img/blog/rrid-ror/iconmonstr-flask-9-240.png" class="featured-figure" alt="Icon Monster flask" >}}
+{{< figure src="/img/blog/rrid-ror/iconmonstr-flask-9-240.png" class="featured-figure" alt="Icon Monster flask." >}}
 
 This blog post explores the difference between "core facilities" in RRID and "facilities" in ROR and provides guidance for those who run facilities on how to effectively use these identifiers.
 
@@ -108,11 +108,11 @@ RRID identifies core facilities because they can be considered as "inputs to exp
 
 The difference between facility acknowledgement and contributor affiliation can be seen by looking at a sample article [published in 2022 in the journal *Leukemia* by Baeten et al.](https://doi.org/10.1038/s41375-021-01491-z) The authors are affiliated with research organizations that can be identified by ROR IDs, including The University of Chicago Medicine Comprehensive Cancer Center ([https://ror.org/042wftp98](https://ror.org/042wftp98)).  
 
-{{< figure src="/img/blog/rrid-ror/ror-affiliations.png" class="blog-figure" alt="Author affiliations of researchers for the article https://doi.org/10.1038/s41375-021-01491-z, best tracked with ROR" caption="Author affiliations of researchers for the article [https://doi.org/10.1038/s41375-021-01491-z](https://doi.org/10.1038/s41375-021-01491-z), best tracked with ROR">}}
+{{< figure src="/img/blog/rrid-ror/ror-affiliations.png" class="blog-figure" alt="List of three author affiliations." caption="Author affiliations of researchers for the article [https://doi.org/10.1038/s41375-021-01491-z](https://doi.org/10.1038/s41375-021-01491-z), best tracked with ROR">}}
 
 In the same paper, the authors also acknowledge support from the DNA Sequencing and Genotyping Facility Core, also known as the [University of Chicago Functional Genomics Core Facility, identified by RRID:SCR_019196](https://rrid.site/data/record/nlx_144509-1/SCR_019196/resolver/mentions?q=*&i=RRID:SCR_019196). 
 
-{{< figure src="/img/blog/rrid-ror/rrid-acknowledgments.png" class="blog-figure" alt="Acknowledgements of support from core facilities in the article https://doi.org/10.1038/s41375-021-01491-z, best tracked with RRID" caption="Acknowledgements of support from core facilities in the article https://doi.org/10.1038/s41375-021-01491-z, best tracked with RRID">}}
+{{< figure src="/img/blog/rrid-ror/rrid-acknowledgments.png" class="blog-figure" alt="Acknowledgements on an article." caption="Acknowledgements of support from core facilities in the article https://doi.org/10.1038/s41375-021-01491-z, best tracked with RRID">}}
 
 In this example, then, **RRIDs help track core facility acknowledgements, while ROR IDs help track contributor affiliations.** These are the typical use cases for RRIDs and ROR IDs. That being said, ROR IDs can also be used to help track facility acknowledgements if the facility has a ROR ID.
 
@@ -125,7 +125,7 @@ Let's look now at how to use RRID and ROR.
 RRIDs are usually added to the main text of the manuscript; they are present in materials or resource tables ([STAR Table example](https://www.sciencedirect.com/science/article/pii/S2211124724012166#sec8)), in the methods section text ([see example](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2021.632354/full#h3)), or in the acknowledgement section ([many core facilities are cited this way](https://pmc.ncbi.nlm.nih.gov/articles/PMC10600361/#s1)). This enables the core owner, and any robot (or undergraduate student) to easily extract the fact that this manuscript is associated with this resource or core facility. Being part of the [JATS standard](https://jats.nlm.nih.gov/archiving/tag-library/1.2d2/element/resource-id.html) means that publishers will pull these identifiers into article metadata for you, at some point, but we are not holding our breath until that happens. Based on the hard work of robots and undergraduate students, RRID pages on both the RRID and Core Marketplace sides list the papers associated with each Core Facility, owners of facilities can also help to fill out this data, for example [https://n2t.net/RRID:SCR_019195](https://n2t.net/RRID:SCR_019195).
 
 
-{{< figure src="/img/blog/rrid-ror/ualberta-core.png" class="blog-figure" alt="Using RRIDs to track papers associated with the University of Alberta Faculty of Medicine and Dentistry Flow Cytometry Core Facility (RRID:SCR_019195)" caption="Using RRIDs to track papers associated with the University of Alberta Faculty of Medicine and Dentistry Flow Cytometry Core Facility (RRID:SCR_019195)">}}
+{{< figure src="/img/blog/rrid-ror/ualberta-core.png" class="blog-figure" alt="U of Alberta RRID record." caption="Using RRIDs to track papers associated with the University of Alberta Faculty of Medicine and Dentistry Flow Cytometry Core Facility (RRID:SCR_019195)">}}
 
 
 
@@ -138,7 +138,7 @@ ROR is “infrastructure for infrastructure,” meaning that ROR is meant to be 
 
 
 
-{{< figure src="/img/blog/rrid-ror/ror-datacite-maglab.png" class="blog-figure" alt="DataCite Commons uses the ROR ID to enable tracking of datasets associated with the National High Magnetic Field Laboratory https://ror.org/03s53g630." caption="[DataCite Commons](https://commons.datacite.org/ror.org/03s53g630) uses the ROR ID to enable tracking of datasets associated with the National High Magnetic Field Laboratory ([https://ror.org/03s53g630](https://ror.org/03s53g630)).">}}
+{{< figure src="/img/blog/rrid-ror/ror-datacite-maglab.png" class="blog-figure" alt="NHML page on DataCite Commons." caption="[DataCite Commons](https://commons.datacite.org/ror.org/03s53g630) uses the ROR ID to enable tracking of datasets associated with the National High Magnetic Field Laboratory ([https://ror.org/03s53g630](https://ror.org/03s53g630)).">}}
 
 
 ROR is the preferred organization identifier for contributor affiliations in ORCID, DataCite, and Crossref and is used in DOI metadata for many item types, including journal articles, datasets, projects, instruments, software, data management plans, and grants.
