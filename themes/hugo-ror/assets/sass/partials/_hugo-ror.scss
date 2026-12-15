@@ -7138,7 +7138,7 @@ iframe {
 
 figcaption p {
 	text-align: center;
-	font-size:.7em;
+	font-size:.8em;
 	font-style:normal;
 	margin-bottom: 1.5em;
 }
@@ -7294,10 +7294,11 @@ h4 .ha, h5 .ha, h6 .ha {
 /* tables */
 
 table { 
-
-margin-right: 2em;
 font-size: .8em;
+text-align: center;
+margin-right: 2em;
 margin-bottom: 2em;
+width:100%;
 border: 1px solid #efefef;
 }
 
