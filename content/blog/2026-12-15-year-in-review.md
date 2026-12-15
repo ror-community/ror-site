@@ -41,7 +41,7 @@ Rory the lion, who accompanied us to PIDfest and whose siblings were distributed
 
 ## Highlights 
 
-{{< callout icon="no-icon" color="green" >}} 
+{{< callout icon="no-icon" color="grey" >}} 
 [Immeasurable impact](#immeasurable-impact) 
 
 > ROR use is growing and ROR’s impact is undeniable.
@@ -174,13 +174,13 @@ We also made some potentially imperceptible but still important improvements to 
 
 In the spring, we began by making changes aimed at improving the website’s accessibility and published an [accessibility statement](https://ror.org/about/accessibility/) with evaluations, subsequent improvements, and current status. In the fall, Joseph upgraded our site generator, removed old code, set up a process to optimize images, and generally fixed up the ROR website to perform at the highest possible level for anyone in any part of the world, no matter the strength of their Internet connection. 
 
-{{< figure src="/img/blog/review2026/ror-website-lighthouse-report.png" alt="Report showing scores in the 90s for performance, accessibility, standards, and SEO." class="blog-figure" caption="[Lighthouse report](https://developer.chrome.com/docs/lighthouse/overview) for ror.org 12/11/2026." >}}
+{{< figure src="/img/blog/review2026/ror-website-lighthouse-report.png" class="blog-figure" alt="Report showing scores in the 90s for performance, accessibility, standards, and SEO." caption="[Lighthouse report](https://developer.chrome.com/docs/lighthouse/overview) for ror.org 12/11/2026." >}}
 
 At the same time as we were doing this low-profile maintenance work, we undertook a much more high-profile project: **developing a new web search application for the ROR registry**. Our primary goals were to modernize the application by rebuilding it in the [Next.js](https://nextjs.org/) framework and to add advanced search capabilities to make it easier for web users to find organizations in ROR by location and other non-name criteria. 
 
 We [released a demo version of the new ROR search application](https://doi.org/10.71938/5q26-nb02) in August 2026, and the ROR community as always proved immensely helpful in giving us feedback and suggesting significant improvements. The beautiful, efficient, and powerful new ROR search debuted in October at [https\://ror.org/search](https://ror.org/search), and we’re very proud of it. 
 
-{{< figure src="/img/blog/review2026/ror-search-city-and-created-date.png" alt="Search by city and date added." caption="The Advanced Search mode of the new web search application enables complex searches for organization records in ROR." >}}
+{{< figure src="/img/blog/review2026/ror-search-city-and-created-date.png" class="blog-figure" alt="Search by city and date added." caption="The Advanced Search mode of the new web search application enables complex searches for organization records in ROR." >}}
 
 ## A pretty perfect PIDfest 
 **Going to PIDfest emphasized the diversity of ROR use and let us meet ROR community members in person.**
@@ -189,19 +189,19 @@ The entire [ROR team](https://ror.org/about/team/) went to [PIDfest](https://pid
 
 We were particularly thrilled to see and hear several presentations from people we've collaborated with to help them address particular challenges or create new opportunities. For instance, our close collaborator [OA Switchboard](https://oaswitchboard.org/) (OASB) has been a particularly enthusiastic adopter of the ROR API single search matching strategy, and OASB Director Yvonne Campfens [presented a poster at PIDfest](https://www.oaswitchboard.org/pidfest-2026-and-evidence) on the significant improvements they’ve seen in matching publisher-supplied author affiliation strings to ROR IDs since they began to implement it. 
 
-{{< figure src="/img/blog/review2026/pidfest-yvonne-campfens.jpg" alt="A woman standing in front of a poster projected behind her." caption="From Metadata Exchange to Measurable Improvement, PIDfest 2026, Leiden, the Netherlands." >}}
+{{< figure src="/img/blog/review2026/pidfest-yvonne-campfens.jpg" class="blog-figure" alt="A woman standing in front of a poster projected behind her." caption="From Metadata Exchange to Measurable Improvement, PIDfest 2026, Leiden, the Netherlands." >}}
 
 We've also worked closely with the Inter-university Consortium for Political and Social Research (ICPSR) for several years, and we were particularly pleased to see their talk on "[Using Persistent Identifiers to Demonstrate the Value of ICPSR Membership](https://doi.org/10.5281/zenodo.23706329)," in which they discussed the benefits of adding ROR IDs for principal investigators (PIs) to ICPSR data collections and then  connecting dataset citations in ICPSR’s Bibliography of Data-related Literature to ICPSR member institutions via ROR and OpenAlex. 
 
 Representatives of organizations with particularly knotty identification problems also came to PIDfest to discuss their ROR journey. For instance, Olivia MacIsaac, Research Information Management Librarian at Indiana University Indianapolis, [presented a poster on addressing affiliation challenges](https://doi.org/10.5281/zenodo.24089079) after the separation of Indiana University-Purdue University Indianapolis (IUPUI) into two separate entities. Olivia’s poster points out that inconsistent affiliation data “can affect research visibility, benchmarking, rankings, and institutional reporting” and advises that institutions should “treat affiliation data as critical institutional infrastructure.” 
 
-{{< figure src="/img/blog/review2026/pidfest-olivia-macisaac.jpg" alt="A woman stands in front of a large projected image." caption="New University Name, Same Affiliation Problems -- How to Tackle Missing, Incomplete, or Messy Data about Authors, PIDfest 2026, Leiden, the Netherlands." >}}
+{{< figure src="/img/blog/review2026/pidfest-olivia-macisaac.jpg" class="blog-figure" alt="A woman stands in front of a large projected image." caption="New University Name, Same Affiliation Problems -- How to Tackle Missing, Incomplete, or Messy Data about Authors, PIDfest 2026, Leiden, the Netherlands." >}}
 
 We also enjoyed meeting Guido Kemeling of Merck KGaA ([https\://ror.org/04b2dty93](https://ror.org/04b2dty93)) and Daniel Verbit of Merck & Co. ([https\://ror.org/02891sr49](https://ror.org/02891sr49)), two distinct global research organizations in the pharmaceutical space that are often confused for one another. We had completed projects to expand and update records for both organizations, first [for Merck & Co](https://github.com/ror-community/ror-updates/issues/15508) and then [for Merck KGaA](https://github.com/ror-community/ror-updates/issues/32077), so we were tickled to be able to introduce Guido and Daniel to one another and to talk with them about research attribution issues in corporate publishing and librarianship. 
 
 It’s stories like these that explain why we filed ROR Director Maria Gould and ROR Product Manager Adam Buttrick’s [presentation on ROR curation](https://pretalx.surf.nl/pidfest-26-2026/talk/LNU9DY/) at PIDfest under the theme “Strengthening Community.” At ROR, curating a comprehensive, complete, and trustworthy registry is always a community endeavor. 
 
-{{< figure src="/img/blog/review2026/pidfest-adam-maria-01.jpg" alt="Two people in front of a whiteboard and presentation." caption="Metadata, Machines, and Manual Oversight: An Inside View of ROR Curation, PIDfest 2026, Leiden, the Netherlands.">}}
+{{< figure src="/img/blog/review2026/pidfest-adam-maria-01.jpg" class="blog-figure" alt="Two people in front of a whiteboard and presentation." caption="Metadata, Machines, and Manual Oversight: An Inside View of ROR Curation, PIDfest 2026, Leiden, the Netherlands.">}}
 
 In short, PIDfest 2026 wasn't just a meeting of metadata nerds: it was an unusually vivid object lesson for us in why ROR is important.
 
@@ -211,7 +211,7 @@ In short, PIDfest 2026 wasn't just a meeting of metadata nerds: it was an unusua
 
 In her [recent recap of PIDfest on the Scholarly Kitchen](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/), PIDonista and ROR friend Alice Meadows highlighted an insight from ROR Product Manager Adam Buttrick. In a panel responding to [ROR friend Cameron Neylon](https://doi.org/10.71938/empz-p763)’s keynote on “Keeping knowledge connected in a hostile information environment,” Adam pointed out that hardware or software alone can’t help save endangered scholarly infrastructure; what’s important is “a community of people that want to continuously reproduce it \[so\] that it reflects the care they have for each other and that the infrastructure has for them… The technology to support it flows from that.” 
 
-{{< figure src="/img/blog/review2026/pidfest-adam-maria-05.jpg" alt="Seated panelists at a conference looking serious." caption="Panel response to Keeping knowledge connected in a hostile information environment, PIDfest 2026, Leiden, the Netherlands." >}}
+{{< figure src="/img/blog/review2026/pidfest-adam-maria-05.jpg" class="blog-figure" alt="Seated panelists at a conference looking serious." caption="Panel response to Keeping knowledge connected in a hostile information environment, PIDfest 2026, Leiden, the Netherlands." >}}
 
 At ROR, we hope always to be an infrastructure that expresses care for the scholarly information community, and we hope that shows both in what we've accomplished together in 2026 and the work we'll accomplish together in 2027. 
 If you have any ideas or opinions on what ROR should be doing next year to maintain our [momentum](https://youtu.be/1GZZnuIaFTU?si=KiieirtBDOC4amdp), you're more than welcome to [contribute these to our roadmap repository](https://github.com/ror-community/ror-roadmap). We also encourage you to [register for the online ROR Annual Meeting Community Update](https://ror.org/events/#ror-annual-meeting-2027-community-update) on February 3rd, 2027 so that you can join us in reflecting on 2026 and planning for 2027.
