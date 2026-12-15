@@ -10,7 +10,7 @@ banner = "/img/banners/ROR_Banner-green.jpg"
 thumb = "/img/blog/review2026/rory-the-lion-04.jpg" 
 images = ['/img/blog/review2026/rory-the-lion-04.jpg']
 authors = ["Amanda French", "Maria Gould", "Adam Buttrick", "Joseph Rhoads"] 
-description = "The annual ROR-port reflects on the current state of ROR and recaps highlights from 2026."
+description = "The annual ROR-port reflects on the current state of ROR and recaps highlights from 2026: adding over 30,000 new records to the registry, seeing ROR integrated into publishing systems and increased use as a funder identifier, reinforcing ROR's underlying technical infrastructure, releasing a new web search interface, and spending quality in-person time with other members of the ROR community at PIDfest."
 doi = ""
 crosspost = ""
 +++ 
@@ -33,7 +33,7 @@ Write us at support@ror.org with any comments or questions.
 
 {{< figure src="/img/blog/review2026/rory-the-lion-04.jpg" alt="Adorable little stuffed lion in a ROR t-shirt." class="featured-figure">}} 
 
-The annual ROR-port reflects on the current state of ROR and recaps highlights from 2026.
+The annual ROR-port reflects on the current state of ROR and recaps highlights from 2026: adding over 30,000 new records to the registry, seeing ROR integrated into publishing systems and increased use as a funder identifier, reinforcing ROR's underlying technical infrastructure, releasing a new web search interface, and spending quality in-person time with other members of the ROR community at PIDfest.
 
 ## Highlights 
 
