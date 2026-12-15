@@ -11,7 +11,7 @@ thumb = "/img/blog/review2026/rory-the-lion-04.jpg"
 images = ['/img/blog/review2026/rory-the-lion-04.jpg']
 authors = ["Amanda French", "Maria Gould", "Adam Buttrick", "Joseph Rhoads"] 
 description = "The annual ROR-port reflects on the current state of ROR and recaps highlights from 2026: adding over 30,000 new records to the registry, seeing ROR integrated into publishing systems and increased use as a funder identifier, reinforcing ROR's underlying technical infrastructure, releasing a new web search interface, and spending quality in-person time with other members of the ROR community at PIDfest."
-doi = ""
+doi = "https://doi.org/10.71938/hqqd-ew16"
 crosspost = ""
 +++ 
 
