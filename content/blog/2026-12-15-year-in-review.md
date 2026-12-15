@@ -56,13 +56,13 @@ The annual ROR-port reflects on the current state of ROR and recaps highlights f
 
 [Technical fortification](#technical-fortification) 
 
-> We fortified ROR’s underlying technical infrastructure this year to future-proof already-strong systems.
+> ROR’s underlying technical infrastructure was fortified this year to future-proof already-strong systems.
 
 > A new search application for the ROR registry enables powerful complex searching in a friendly and well-tested web interface.
 
 [A pretty perfect PIDfest](#a-pretty-perfect-pidfest)
 
-> Going to PIDfest emphasized the diversity of ROR use and let ROR community members meet in person.
+> Going to PIDfest emphasized the diversity of ROR uses and let ROR community members meet in person.
 
 [Working together in 2027](#working-together-in-2027)
 
@@ -72,7 +72,7 @@ The annual ROR-port reflects on the current state of ROR and recaps highlights f
 
 ## Immeasurable impact 
 
-**ROR use is growing and ROR’s impact is undeniable.** 
+_**ROR use is growing and ROR’s impact is undeniable.**_
 
 Before exploring the highlights of ROR’s 2026, let’s take a step back and look around to see where ROR is right now more generally. What impact is ROR having, and how can that be assessed? 
 
@@ -107,11 +107,11 @@ That’s a broad perspective on where ROR is on the map, then. Let’s now take 
 
 ## Care in curation  
 
-**The registry added over 30,000 records to ROR in 2026, including over 6,700 funders.** 
+_**The registry added over 30,000 records to ROR in 2026, including over 6,700 funders.**_ 
 
-**ROR’s regional coverage of research organizations in Southeast Asia saw the greatest expansion.** 
+_**ROR’s regional coverage of research organizations in Southeast Asia saw the greatest expansion.**_ 
 
-**Stable, open, national-level data sources proved immensely valuable for ROR curation this year.** 
+_**Stable, open, national-level data sources proved immensely valuable for ROR curation this year.**_ 
 
 The registry itself is of course the beating heart of the ROR initiative, and the community curation model is central to ROR. Over the course of 2026, this community-led approach to ROR curation resulted in increased representation in the registry of **funders,** increased coverage of research organizations in **priority geographic regions**, and trustworthy information derived from **national-level data sources**. 
 
@@ -124,14 +124,14 @@ Here are some of the community curation projects that benefited from this kind o
 - Expanding coverage of Canadian research organizations by reconciling national-level data sources with additional, targeted curation feedback from OpenAlex and the Canadian Institutes of Health Research (CIHR). 
 - Adding over 400 new German organizations from the funded institutions listed in GERiT (German Research Institutions), a service of the Deutsche Forschungsgemeinschaft (DFG). 
 - Adding more than 1,000 Australian records through review and integration of several national-level Australian data sources.
-- Ingested over 800 Ukrainian research organizations from EDBO, the Unified State Electronic Database on Education maintained by Ukraine's Ministry of Education and Science. 
+- Ingesting over 800 Ukrainian research organizations from EDBO, the Unified State Electronic Database on Education maintained by Ukraine's Ministry of Education and Science. 
 - Improving the quality and completeness of domain field metadata at scale thanks to feedback and analysis from Valency Systems. 
 
 In all, **more than 30,000 records** were added to ROR in 2026 and **more than 18,000 curation requests were processed**. 
 
 ## Awesome adopters
 
-**It was a breakout year for ROR adoption in publishing systems and for ROR use as a funder identifier.**
+_**It was a breakout year for ROR adoption in publishing systems and for ROR use as a funder identifier.**_
 
 It’s fair to say that 2026 has been **a breakout year for ROR adoption in publishing systems** and for **ROR use as a funder identifier**. Several creators of publishing systems were kind enough to collaborate with ROR Technical Community Manager Amanda French this year on blog posts detailing how and why they use ROR:
 
@@ -153,13 +153,13 @@ In October, OpenAlex [standardized on using ROR IDs for funders](https://lnkd.in
 
 Crossref also [implemented funder name to ROR ID matching in September 2026](https://doi.org/10.71938/vwjc-1725), resulting in a 34% increase in records with ROR IDs for funders over three months, up from [74,910](file:///Users/amandafrench/Library/Containers/com.microsoft.Word/Data/Library/Preferences/AutoRecovery/74910) on September 1, 2026 to [11,4057](https://api.crossref.org/works?filter=has-funder-ror-id:t,until-deposit-date:2025-12-01&rows=0) on December 1, 2026. All these integrations and initiatives will go a long way toward establishing ROR as the obvious, standard, and ubiquitous funder identifier.
 
-Even though increased ROR use in publishing systems was the front-page story of 2026, other kinds of systems are definitely still using ROR to add features and functionality. In late November, for instance, Figshare announced that it has [completed its planned work](https://support.figshare.com/en/articles/14938817) to build ROR into *both* author profile affiliations *and* item-level affiliations with the new Item Type Based Metadata. Repositories are still in the game!
+Even though increased ROR use in publishing systems was the front-page story of 2026, other kinds of systems are definitely still using ROR to add features and functionality. In late November, for instance, Figshare announced that it has [completed its planned work](https://support.figshare.com/en/articles/14938817) to build ROR into *both* author profile affiliations *and* item-level affiliations with the new Item Type Based Metadata.
 
 ## Technical fortification 
 
-**ROR’s underlying technical infrastructure was fortified this year to future-proof already-strong systems.**
+_**ROR’s underlying technical infrastructure was fortified this year to future-proof already-strong systems.**_
 
-**A new search application for the ROR registry enables powerful complex searching in a friendly and well-tested web interface.** 
+_**A new search application for the ROR registry enables powerful complex searching in a friendly and well-tested web interface.**_
 
 A key technical goal in 2026 was to **fortify ROR’s underlying infrastructure** – to make an already strong foundation even stronger by doing necessary but largely invisible work now to forestall vulnerabilities and [technical debt](https://www.gocomics.com/brewsterrockit/2026/12/08) in the future. ROR Technical Lead Joseph Rhoads [worked](https://github.com/ror-community/ror-api/pulls?q=is%3Apr+state%3Aclosed+involves%3Ajrhoads) on rationalizing development environments, improving deployment processes, optimizing gateways, and upgrading underlying libraries and databases for the ROR REST API. 
 
@@ -179,7 +179,7 @@ This low-profile maintenance work ran concurrently with a more high-profile proj
 
 ## A pretty perfect PIDfest 
 
-**Going to PIDfest emphasized the diversity of ROR uses and let ROR community members meet in person.**
+_**Going to PIDfest emphasized the diversity of ROR uses and let ROR community members meet in person.**_
 
 The entire [ROR team](https://ror.org/about/team/) went to [PIDfest](https://pidfest.org/) in Leiden in the Netherlands at the end of October, and it was certainly one of the highlights of the year. Members of the ROR team attend many conferences, of course, but PIDfest 2026 was special not only because we were all there together, but also because PIDfest gave us so many delightful and energizing opportunities to learn about new uses of ROR and to meet ROR community members in person instead of online. The **number and variety of PIDfest presentations on ROR was particularly notable**. [At least 18 PIDfest sessions mentioned ROR in the title or abstract](https://zenodo.org/communities/pidfest2026/records?q=ror&l=list&p=1&s=10&sort=bestmatch), describing ROR uses for data visualization, for scientific instrument identification, for finding Canadian datasets, and more. 
 
@@ -203,7 +203,7 @@ In short, PIDfest 2026 wasn't just a meeting of metadata nerds: it was an unusua
 
 ## Working together in 2027 
 
-**Scholarly infrastructure relies on community.**
+_**Scholarly infrastructure relies on community.**_
 
 In her [recent recap of PIDfest on the Scholarly Kitchen](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/), PIDonista and ROR friend Alice Meadows highlighted an insight from ROR Product Manager Adam Buttrick. In a panel responding to [ROR friend Cameron Neylon](https://doi.org/10.71938/empz-p763)’s keynote on “Keeping knowledge connected in a hostile information environment,” Adam pointed out that hardware or software alone can’t help save endangered scholarly infrastructure; what’s important is “a community of people that want to continuously reproduce it [so] that it reflects the care they have for each other and that the infrastructure has for them… The technology to support it flows from that.” 
 
