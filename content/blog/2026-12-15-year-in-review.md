@@ -88,7 +88,7 @@ ROR is also popular in metaresearch, bibliometrics, informetrics, scientometrics
 
 Another way to assess ROR’s impact might be to examine ROR’s increasing role in national research frameworks. ROR is one of five “priority PIDs” in the [Australian National PID Strategy and Roadmap](https://pidroadmap.ardc.edu.au/pids/implement-pids-at-your-organisation); ROR is one of three “gold standard” PIDs in the [Canadian PID Strategy](https://doi.org/10.5281/zenodo.19206680), and ROR is recommended in the section of the [French Open Science Strategy](https://www.enseignementsup-recherche.gouv.fr/en/french-open-science-strategy-2026-2033) that aims to “Consolidate France's position within the European and International Open Science landscape.” 
 
-In short, **ROR’s impact is undeniable**. Year-over-year comparison of ROR IDs in ORCID, DataCite, and especially Crossref records from 2025 to 2026 show marked increases.[^2] 
+In short, **ROR’s impact is undeniable**. Year-over-year comparison of ROR IDs in ORCID, DataCite, and especially Crossref records from 2025 to 2026 shows marked increases.[^2] 
 
 | Crossref records with ROR IDs for affiliations | Dec 2025 | Dec 2026  | % increase |
 | ----- | ----- | ----- | ----- |
