@@ -55,7 +55,11 @@ description = "Research Organization Registry (ROR) upcoming and past events, in
 - Duration: 1 hour
 - Location: Online
 - Recorded: Yes
-- Description: In the first Community Showcase, best for attendees in Europe / Africa / Americas, we devote an hour to hearing in-depth talks from featured ROR integrators about how and why they're using ROR.
+- Description: In the first Community Showcase, best for attendees in Europe / Africa / Americas, we devote an hour to hearing in-depth talks from featured ROR integrators about how and why they're using ROR. 
+- Speakers: 
+    - Anton Heimann, [Aries Systems](https://www.ariessys.com/)
+    - Colin Adcock, [American Physical Society](https://www.aps.org/)
+    - Tiago Barros, [Signals](https://research-signals.com)
 
 {{< button color="green" link="https://crossref.zoom.us/meeting/register/oJDjZEI7S2u4fQ3Tsm_2Qw" >}} Register for the first Community Showcase {{< /button >}}
 
