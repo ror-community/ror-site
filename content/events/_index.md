@@ -252,7 +252,7 @@ May 15, 2025 | [Event details and materials](/events/2025-05-15-eurocris)
 
 ---
 
-### Feria Internacional del Libro Bogotá 
+### Feria Internacional del Libro Bogotá {#feria-internacional-del-libro-bogota}
 
 April 29, 2025 | [Event details and materials](/events/2025-04-29-feria-internacional-del-libro-bogota)
 
