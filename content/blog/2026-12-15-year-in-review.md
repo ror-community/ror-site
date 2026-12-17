@@ -86,19 +86,19 @@ Another way to assess ROR’s impact might be to examine ROR’s increasing role
 
 In short, **ROR’s impact is undeniable**. Year-over-year comparison of ROR IDs in ORCID, DataCite, and especially Crossref records from 2025 to 2026 shows marked increases.[^2] 
 
-| Crossref records with ROR IDs for affiliations | Dec 2025 | Dec 2026  | % increase |
+| Crossref records with ROR IDs for affiliations | [2025-12-01](https://api.crossref.org/works?filter=has-affiliation-ror-id:t,until-deposit-date:2025-12-01&rows=0) | [2026-12-01](https://api.crossref.org/works?filter=has-affiliation-ror-id:t,until-deposit-date:2026-12-01&rows=0)  | % increase |
 | ----- | ----- | ----- | ----- |
-|  | 193,553 | 868,253 | 349% |
+| | 185,836 | 847,021 | 356% |
 
-| Crossref records with ROR IDs for funders | Dec 2025 | Dec 2026 | % increase |
+| Crossref records with ROR IDs for funders | [2025-12-01](https://api.crossref.org/works?filter=has-funder-ror-id:t,until-deposit-date:2025-12-01&rows=0) | [2026-12-01](https://api.crossref.org/works?filter=has-funder-ror-id:t,until-deposit-date:2026-12-01&rows=0) | % increase |
 | ----- | ----- | ----- | ----- |
-| | 114,059 | 458,350 | 302% |
+| | 114,035 | 448,080 | 293% |
 
-| DataCite records with ROR IDs | Dec 2025 | Dec 2026 | % increase |
+| DataCite records with ROR IDs | [2025-12-01](https://api.datacite.org/dois?query=(creators.affiliation.affiliationIdentifierScheme:ROR+OR+contributors.affiliation.affiliationIdentifierScheme:ROR+OR+fundingReferences.funderIdentifierType:ROR+OR+publisher.schemeUri:%22https://ror.org%22+OR+publisher.publisherIdentifier:*ror*)+AND+created:[2018-08-16+TO+2025-12-01]&affiliation=true&publisher=true&page[size]=0&disable-facets=true) | [2026-12-01](https://api.datacite.org/dois?query=(creators.affiliation.affiliationIdentifierScheme:ROR+OR+contributors.affiliation.affiliationIdentifierScheme:ROR+OR+fundingReferences.funderIdentifierType:ROR+OR+publisher.schemeUri:%22https://ror.org%22+OR+publisher.publisherIdentifier:*ror*)+AND+created:[2018-08-16+TO+2026-12-01]&affiliation=true&publisher=true&page[size]=0&disable-facets=true) | % increase |
 | ----- | ----- | ----- | ----- |
-| | 32,972,055 | 50,912,354 | 54% |
+| | 40,821,326 | 65,950,774 | 62% |
 
-| ORCID records with ROR IDs | Dec 2025 | Dec 2026 | % increase |
+| [ORCID records with ROR IDs](https://ror.org/about/impact/#ror-ids-in-orcid-metadata) | 2025-12-01 | 2026-12-09 | % increase |
 | ----- | ----- | ----- | ----- |
 | | 6,745,998 | 10,699,907 | 59% |
 
@@ -218,4 +218,4 @@ Thank you for your continued engagement with and support of ROR!
 
 [^1]: Salatino, A., Osborne, F., Recupero, D. R., Angioni, S., & Motta, E. (2026). Does Diversity of Expertise Drive Citation Impact? Evidence from Computer Science. *Scientometrics*. [https://doi.org/10.1007/s11192-026-05560-x](https://doi.org/10.1007/s11192-026-05560-x).
 
-[^2]: Crossref [implemented automatic funder name to ROR ID matching in September 2026](https://doi.org/10.71938/vwjc-1725), which accounts for part of the increase in ROR IDs for funders in Crossref metadata.
+[^2]: Crossref [implemented automatic funder name to ROR ID matching in September 2026](https://doi.org/10.71938/vwjc-1725), which accounts for part of the increase in ROR IDs for funders in Crossref metadata. 
