@@ -7330,6 +7330,15 @@ table td a {
 	font-weight: bold;
 }
 
+@media screen and (max-width:320px) {
+table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  white-space: nowrap; 
+}
+}
+
 /* footnotes */ 
 
 .footnotes {
