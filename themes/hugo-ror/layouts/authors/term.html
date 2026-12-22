@@ -26,7 +26,7 @@
                        {{- end -}}{{- end -}}
                        
                        {{ if .Params.orcid }}
-                       <p class="pids">{{ .Title }}'s ORCID iD: <a href="{{ .Params.orcid }}" aria-label="View ORCID record"><img src="/img/ORCID-iD_icon_vector.svg"  alt="ORCID iD" /> {{ .Params.orcid }}</a></p>{{ end }}
+                       <p class="pids">{{ .Title }}'s ORCID iD: <a href="{{ .Params.orcid }}" aria-label="View ORCID record"><img src="/img/ORCID-iD_icon_vector.svg"  alt="ORCID logo." /> {{ .Params.orcid }}</a></p>{{ end }}
                        
                        {{ if eq .Params.authortype "person" }}                     
                        {{ if .Params.rorname }}
