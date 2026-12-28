@@ -21,7 +21,7 @@ reglink = ""
 +++
 
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vQHVnwBr3sBEdI5S4Qs4e_nWsH7nGwdufyeyfPqz8Ko_8htDFHDifM_n2L7g8iAcxdb1smi7b4RkYhr/pub?start=false&loop=false&delayms=3000)
 
@@ -29,7 +29,7 @@ reglink = ""
 
 ---
 
-## Recording 
+### Recording 
 
 ### Open Access Monitor Germany
 

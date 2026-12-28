@@ -20,7 +20,7 @@ website = "https://www.choice360.org/webinars/open-affiliation-metadata-how-rece
 reglink = ""
 +++
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vTgPAQCI29OT4yBzGhyenjy-ttTBfhl5otCmzl-JKEtMYcJ-QBxPX7Drs-ZD0IN-2Wze9-3aKQE6fr2/pub?start=false&loop=false&delayms=3000)
 
@@ -28,7 +28,7 @@ reglink = ""
 
 ---
 
-## Recording 
+### Recording 
 
 {{< youtube id="8KtTuwAoGqQ" >}}
 

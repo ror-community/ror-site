@@ -28,7 +28,7 @@ reglink = ""
 - **Scott Edmunds, Editor in Chief at [GigaScience Press](https://www.gigasciencepress.org/)**, explaine how and why ROR is added to XML in GigaScience Press publications. 
 - **Masatsura Igami, Director, Center for S&T Foresight and Indicators, [NISTEP](https://www.nistep.go.jp/en/)** supported by Natsuo Onodera, Affiliated Fellow, NISTEP, present a report on their work to link the NISTEP Organization Name Directory / NISTEP Dictionary to ROR. 
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vQNfYOCpuVg7PHENio2JJFbedMM1E8q5wPAkVGZTmDkEP8WUto8mcb3llXPgiXY2xT2q-irtX90D2bV/pub?start=false&loop=false&delayms=3000)
 
@@ -36,7 +36,7 @@ reglink = ""
 
 ---
 
-## Recording 
+### Recording 
 
 {{< youtube id="G6jefhDZ3tQ" >}}
 

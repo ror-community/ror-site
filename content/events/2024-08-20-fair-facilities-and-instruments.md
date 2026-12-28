@@ -22,7 +22,7 @@ reglink = "https://ncar.github.io/FAIR-Facilities-Instruments/"
 
 <!-- Post-event content template
 
-## Materials 
+### Materials 
 
 - [Slides from event]()
 
@@ -30,7 +30,7 @@ reglink = "https://ncar.github.io/FAIR-Facilities-Instruments/"
 
 ---
 
-## Recording 
+### Recording 
 
 {{< youtube id="XXX" >}}
 

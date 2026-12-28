@@ -20,7 +20,7 @@ website = "https://datacite.org/event/datacite-open-hours-july-2024/"
 reglink = ""
 +++
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://doi.org/10.5281/zenodo.12799001)
 

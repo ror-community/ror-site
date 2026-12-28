@@ -20,7 +20,7 @@ website = "https://www.berlin-university-alliance.de/commitments/sharing-resourc
 reglink = ""
 +++
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://doi.org/10.5281/zenodo.5837887)
 

@@ -22,7 +22,7 @@ reglink = "https://crossref.zoom.us/meeting/register/KsFUltcDSqiZXFKZ5UpLtw"
 
 <!-- List speakers and affiliations here
 
-## Speakers
+### Speakers
 
 * 
 
@@ -30,7 +30,7 @@ reglink = "https://crossref.zoom.us/meeting/register/KsFUltcDSqiZXFKZ5UpLtw"
 
 <!-- Post-event content template
 
-## Materials 
+### Materials 
 
 - [Slides from event]()
 
@@ -38,7 +38,7 @@ reglink = "https://crossref.zoom.us/meeting/register/KsFUltcDSqiZXFKZ5UpLtw"
 
 ---
 
-## Recording 
+### Recording 
 
 {{< youtube id="XXX" title="" start="" >}}
 

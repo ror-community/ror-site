@@ -21,7 +21,7 @@ reglink = "https://crossref.zoom.us/meeting/register/PX_TPzyAQJO3KGrNhuQFuA"
 +++
 
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vR30Oh-xfxV1lG77Q5w-9HQhlDeimFKELR8je-MF5hBPwi3_OeSbK2Hgf2BTUKP2xmH_9YcYVUlLWKm/pub?start=false&loop=false&delayms=3000)
 
@@ -29,7 +29,7 @@ reglink = "https://crossref.zoom.us/meeting/register/PX_TPzyAQJO3KGrNhuQFuA"
 
 ---
 
-## Recording 
+### Recording 
 
 {{< youtube id="F21fL46xkMM" >}}
 

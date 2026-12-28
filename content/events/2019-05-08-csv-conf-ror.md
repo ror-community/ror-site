@@ -21,13 +21,13 @@ reglink = ""
 +++
 
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/1zoafQeN2zy7SG4R_CYTYCFVbt7Q62ZbbRIpMs-QnGVU/pub?start=false&loop=false&delayms=3000)
 
 {{< iframe "https://docs.google.com/presentation/d/1zoafQeN2zy7SG4R_CYTYCFVbt7Q62ZbbRIpMs-QnGVU/embed?start=false&loop=false&delayms=3000" >}}
 
-## Recording
+### Recording
 
 {{< youtube id="E0nTPEqoHow" >}}
 

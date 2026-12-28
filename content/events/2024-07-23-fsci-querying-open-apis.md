@@ -20,7 +20,7 @@ reglink = ""
 +++
 
 
-## Materials 
+### Materials 
 
 Recordings of the course are only available to course registrants, but the course materials are available below. 
 

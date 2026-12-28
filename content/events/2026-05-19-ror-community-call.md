@@ -20,7 +20,7 @@ website = ""
 reglink = ""
 +++
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vQ7-xEJq0-6isUEp6dmUe3iybFFi6fljM0gbAkX963yTkpJe3JO7MyfrY90N65xSliK0enmFnyJEsKZ/pub?start=false&loop=false&delayms=3000)
 
@@ -28,7 +28,7 @@ reglink = ""
 
 ---
 
-## Recording 
+### Recording 
 
 {{< youtube id="uYldTA887aw" >}}
 

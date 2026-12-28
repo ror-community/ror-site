@@ -21,7 +21,7 @@ reglink = "https://crossref.zoom.us/meeting/register/u24MW3cvQrChX7obuewuMw"
 +++
 
 
-## Materials 
+### Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vRkhD9TWiw02OjXS6AkCRk-lAYTeLNWK0feBY8Qk6YVBvN7vjNCizPGHMp4Jl57SxS_3_GGiGO4BBjx/pub?start=false&loop=false&delayms=3000)
 
@@ -29,7 +29,7 @@ reglink = "https://crossref.zoom.us/meeting/register/u24MW3cvQrChX7obuewuMw"
 
 ---
 
-## Recording 
+### Recording 
 
 {{< youtube id="gpZfT3fDJJ8" title="ROR Community Call September 2026" start="" class="" >}}
 
