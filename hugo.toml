@@ -93,6 +93,4 @@ enableGitInfo = true
   archive = 'archives'
   author = 'authors'
   eventarchive = 'eventarchives'  
-  eventtype = 'eventtypes'
-  eventtag = 'event-tags'  
-  
+  eventtype = 'eventtypes' 

@@ -30,7 +30,7 @@
                           <strong class="category-link">{{ index .Params.eventarchives 0 }}</strong>
                           {{ end }}
                         {{ end }}
-                        <h3 class="event-title"><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+                        <h2 class="event-title"><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
 			   <ul>
                {{ if .Params.startdate }}
                <li>Date{{if .Params.enddate}}s{{else}}{{end}}: {{ .Params.startdate | time.Format "Monday, January 2, 2006" }}{{if .Params.enddate }} - {{ .Params.enddate | time.Format "Monday, January 2, 2006" }}{{ else }}{{ end }}</li>
