@@ -13,13 +13,13 @@ aliases = [
 
 ## What is ROR?
 
-The Research Organization Registry (ROR) is a global, community-led registry of open persistent identifiers for research organizations. ROR makes it easy for anyone or any system to disambiguate institution names and connect research organizations to researchers and research outputs.
+The Research Organization Registry (ROR) is a global, community-led registry of open persistent identifiers for research and funding organizations that is operated as a collaborative initiative by [California Digital Library](https://cdlib.org), [Crossref](https://crossref.org), and [DataCite](https://datacite.org).
 
-Organizations are not static entities. They change their names, merge, split, shut down, and re-emerge, and this makes it difficult to connect research organizations to research outputs and researchers. A persistent identifier for research organizations makes this easier.
+Organizations go by many names in many languages, and over time they change their names, merge, split, shut down, and re-emerge. Moreover, many organizations around the world have the same or similar names and acronyms. Using a unique persistent identifier (https://ror.org/02k7v4d05) rather than a potentially varying and ambiguous organization name (University of Bern, Université de Bern, Universität Bern, UB) makes it easier to connect research and funding organizations to associated research outputs in scholarly systems reliably and at scale. 
 
-ROR is the first and only organization identifier that is openly available (CC0 data available via an open REST API and public data dump), specifically focused on identifying affiliations in scholarly metadata, developed as a community initiative to meet community use cases, and designed to be integrated into open scholarly infrastructure. It is the default identifier supported in [Crossref](https://crossref.org) DOI metadata, [DataCite](https://datacite.org) DOI metadata, and [ORCID](https://orcid.org).
+ROR is the first and only open organization identifier developed as a community initiative to meet community use cases, with interoperable CC0 data for thousands of research organizations freely available at no cost via a REST API, downloadable dataset, and web-based search. Scholarly systems of all kinds around the world use ROR to standardize organization information for publishing workflows, institutional research tracking, funding impact assessment, and business and research intelligence. 
 
-ROR is used in journal publishing systems, data repositories, funder and grant management platforms, open access workflows, and other research infrastructure components to disambiguate institutional affiliations, improve discovery and tracking of research outputs by affiliation, and facilitate OA publishing workflows, among other use cases. 
+As "infrastructure for infrastructure," ROR is used in manuscript submission and peer review systems, journal hosting systems, preprint servers and repository systems, RIS and CRIS systems, funding and grants management systems, discovery systems, and other platforms. ROR is also the preferred organization identifier in Crossref DOI metadata, DataCite DOI metadata, and ORCID profiles.
 
 {{< button color="green" link="/community#adopters" >}} Read about current ROR integrations {{< /button >}}
 

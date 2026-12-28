@@ -7138,6 +7138,9 @@ iframe {
 
 figcaption p {
 	text-align: center;
+	font-size:.8em;
+	font-style:normal;
+	margin-bottom: 1.5em;
 }
 
 .blog pre code {
@@ -7291,10 +7294,12 @@ h4 .ha, h5 .ha, h6 .ha {
 /* tables */
 
 table { 
-
-margin-right: 2em;
 font-size: .8em;
+text-align: center;
+margin-right: 2em;
 margin-bottom: 2em;
+width:100%;
+border: 1px solid #efefef;
 }
 
 td,
@@ -7325,9 +7330,13 @@ table td a {
 	font-weight: bold;
 }
 
-.caption {
-	font-size:.8em;font-style:italic;
-	margin-bottom: 1.5em;
+@media screen and (max-width:320px) {
+table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  white-space: nowrap; 
+}
 }
 
 /* footnotes */ 
@@ -7353,10 +7362,6 @@ margin-bottom: .5rem;
 text-transform: capitalize;
 }
 
-div .taxonomy { 
-margin-bottom: 0;
-}
-
 /* iframes */
 
  .iframe-container {
@@ -7378,18 +7383,6 @@ margin-bottom: 0;
 .airtable-embed {
 	width: 100%;
 	height: 900px;
-}
-
-/* event styles */
-
-.event-title { 
-	margin-top: 0; 
-}
-
-.event-info { 
-
-margin: .5rem 0 .5rem 0;
-
 }
 
 /* author page */

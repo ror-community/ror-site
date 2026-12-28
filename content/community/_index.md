@@ -33,20 +33,6 @@ The [ROR Technical Forum](https://groups.google.com/a/ror.org/g/ror-tech) is for
 ### Curation Advisory Board 
 The [ROR Curation Advisory Board](/registry/#curation-advisory-board) reviews suggested updates to the registry and advises on curation practices and standards. 
 
-### Steering Group
-The ROR Steering Group is a small advisory body composed of the [ROR Operations Team](/about/team/#operations-team) plus external members who are key stakeholders in the global scholarly communication ecosystem. The ROR Steering Group was [initiated in November 2019](/blog/2019-11-22-meet-the-ror-steering-group/) to provide input on ROR priorities and strategy. Steering Group activities are guided by a [terms of reference document (pdf)](/documents/ROR-Steering-Group-Terms-2023-01.pdf).
-
-- Matt Buys, [DataCite](https://datacite.org/) (permanent member)
-- John Chodacki, [California Digital Library](https://cdlib.org/) (CDL) (permanent member)
-- Lautaro Matas, [LA Referencia](https://www.lareferencia.info/)
-- Ritsuko Nakajima, [Japan Science and Technology Agency](https://www.jst.go.jp/) (JST)
-- Joy Owango, [Training Centre in Communication](https://www.tcc-africa.org/) (TCC Africa)
-- Ed Pentz, [Crossref](https://www.crossref.org) (permanent member)
-- Judy Ruttenberg, [Association of Research Libraries](https://www.arl.org/) (ARL)
-- Kathleen Shearer, [Confederation of Open Access Repositories](https://www.coar-repositories.org/) (COAR)
-- Chris Shillum, [ORCID](https://orcid.org/)
-- Natasha Simons, [Australian Research Data Commons](https://ardc.edu.au/) (ARDC)
-
 ## Who's using ROR {#adopters} 
 Many scholarly communication systems are already using ROR, and many others are working on integrating ROR. Listed below are the latest known ROR adopters -- if your system's integration of ROR does not appear on the list, please let us know.
 
