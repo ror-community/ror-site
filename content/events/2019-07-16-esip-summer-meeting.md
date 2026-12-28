@@ -27,5 +27,11 @@ reglink = ""
 
 {{< iframe "https://widgets.figshare.com/articles/9252824/embed?show_title=1"  >}}
 
+---
+
+### Recording 
+
+{{< youtube id="BAm4xMBp_yI" title=" Metadata Evaluation - Tools and Results" start="39:46" >}}
+
 
 
