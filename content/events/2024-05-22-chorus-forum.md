@@ -21,7 +21,7 @@ website = "https://www.chorusaccess.org/events/chorus-forum-navigating-the-futur
 reglink = ""
 +++
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vRcHEvTQKsI00Mn6Le5M8xxSwOWZJ9mpgWuJkeIbO_iBHnylzWVEAzHcONDdGJlcoGZXF_6jGL4Heqa/pub?start=false&loop=false&delayms=3000)
 
@@ -29,7 +29,7 @@ reglink = ""
 
 ---
 
-### Recording 
+## Recording 
 
 {{< youtube "VqfN2msKzn4" >}} 
 

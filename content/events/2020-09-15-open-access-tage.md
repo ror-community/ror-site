@@ -21,6 +21,6 @@ title = 'Open Access Tage 2020'
 website = 'https://open-access-tage.de/en/open-access-tage-2020-bielefeld-online/programm/postersession'
 +++
 
-### Materials 
+## Materials 
 
 - [Poster from event](https://doi.org/10.5281/zenodo.3925889)

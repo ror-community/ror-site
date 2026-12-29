@@ -21,7 +21,7 @@ title = 'Open Repositories'
 website = 'https://or2020.sun.ac.za/'
 +++
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://doi.org/10.5281/zenodo.3875104)
 

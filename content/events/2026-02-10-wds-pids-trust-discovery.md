@@ -21,7 +21,7 @@ website = "https://worlddatasystem.org/webinars/"
 reglink = "https://tennessee.zoom.us/webinar/register/WN_1EOW4pb6Tg-wCKYmM9-glw"
 +++
 
-### Materials 
+## Materials 
 
 - [Slides from event - EMEA timezone](https://docs.google.com/presentation/d/e/2PACX-1vTvQUWO8TM7_ApLPzWowRuCGHqozFr23eR0ztMrrt6cXGAfPFzoLZwOCVn_36H8LnktTIJj5ojTy1kg/pub?start=false&loop=false&delayms=3000)
 
@@ -34,7 +34,7 @@ reglink = "https://tennessee.zoom.us/webinar/register/WN_1EOW4pb6Tg-wCKYmM9-glw"
 
 <!--
 
-### Recording 
+## Recording 
 
 {{< youtube id="XXX" >}}
 

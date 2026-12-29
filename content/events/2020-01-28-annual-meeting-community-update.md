@@ -30,7 +30,7 @@ reglink = ""
 - Ted Habermann, Metadata Game Changers
 
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vRkR3GOZgRmOKahO_LlxlKb4AaPhQuu4BNjeA4oBgRY-6-DpCCAYnN_i2KjxMfJKS28nkgkbq1sYmki/pub?start=false&loop=false&delayms=3000)
 

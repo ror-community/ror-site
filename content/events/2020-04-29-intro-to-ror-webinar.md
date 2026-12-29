@@ -22,7 +22,7 @@ website = ''
 +++
 
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://doi.org/10.6084/m9.figshare.12233303)
 
@@ -30,7 +30,7 @@ website = ''
 
 ---
 
-### Recording 
+## Recording 
 
 {{< youtube id="W61JMsC3Dho" >}}
 

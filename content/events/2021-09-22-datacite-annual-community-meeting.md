@@ -22,20 +22,20 @@ reglink = ""
 +++
 
 
-### Speakers 
+## Speakers 
 
 - Crossref: Rachael Lammey
 - DataCite: Liz Krznarich & Paul Vierkant
 - ORCID: Tom Demeranville & Julie Petro
 - ROR: Maria Gould & Liz Krznarich
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://doi.org/10.5281/zenodo.5532631)
 
 ---
 
-### Recording 
+## Recording 
 
 {{< youtube id="NVOp5cmgx1k" >}}
 

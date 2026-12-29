@@ -23,7 +23,7 @@ reglink = ""
 
 <!-- List speakers and affiliations here
 
-### Speakers
+## Speakers
 
 * 
 
@@ -31,7 +31,7 @@ reglink = ""
 
 <!-- Post-event content template
 
-### Materials 
+## Materials 
 
 - [Slides from event]()
 
@@ -39,7 +39,7 @@ reglink = ""
 
 ---
 
-### Recording 
+## Recording 
 
 {{< youtube id="XXX" title="" start="" >}}
 

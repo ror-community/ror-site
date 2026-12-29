@@ -21,7 +21,7 @@ title = 'Crossref LIVE Oakland 2019'
 website = 'https://community.crossref.org/t/crossref-live-oakland-california/1093'
 +++
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vQsEVaSwp6xtwOVTdejVbiz2n4x-FPIcGfy6ncPLHT_pPwqQaZmXrxCfEpx9zZvMHoyShfyEL7x4IgL/pub?start=false&loop=false&delayms=3000)
 

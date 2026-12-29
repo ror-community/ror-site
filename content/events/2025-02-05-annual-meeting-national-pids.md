@@ -35,7 +35,7 @@ reglink = ""
 - **Michelle Doran of Ireland's [National Open Research Forum](https://dri.ie/norf/)** discusses a recent report on [Recommendations and Roadmap for an Irish National PID Strategy](https://doi.org/10.7486/DRI.sn00qt29n).
 
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vQUEfGm7g1guf70GhlKNpH4RjJPkG0_iSjHSflUjf6cjWYqqIaJqmRx-cbZN85xFXJ-5lcV9vF78IU4/pub?start=false&loop=false&delayms=3000)
 
@@ -43,7 +43,7 @@ reglink = ""
 
 ---
 
-### Recording 
+## Recording 
 
 {{< youtube id="W-vTrd_xfZM" >}}
 

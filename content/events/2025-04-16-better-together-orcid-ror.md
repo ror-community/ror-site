@@ -21,13 +21,13 @@ website = "https://info.orcid.org/event/better-together-orcid-ror/"
 reglink = ""
 +++
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://info.orcid.org/wp-content/uploads/2025/04/Better-Together-2025-ORCID-ROR-2.pdf) (PDF)
 
 ---
 
-### Recording 
+## Recording 
 
 - [Recording of event](https://vimeo.com/1076379210?share=copy) (on Vimeo)
 

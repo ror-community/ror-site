@@ -20,7 +20,7 @@ website = "https://open-access-tage.de/en/open-access-tage-2019-hannover"
 reglink = ""
 +++
 
-### Materials 
+## Materials 
 
 - [Poster from event](https://doi.org/10.5281/zenodo.3464173)
 

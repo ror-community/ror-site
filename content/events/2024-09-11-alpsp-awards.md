@@ -21,7 +21,7 @@ website = ""
 reglink = ""
 +++
 
-### Materials 
+## Materials 
 
 - ALPSP blog post spotlighting ROR: https://blog.alpsp.org/2024/08/spotlight-on-research-organization.html 
 
@@ -31,7 +31,7 @@ reglink = ""
 
 ---
 
-### Recording 
+## Recording 
 
 {{< youtube id="7eprLaMe8dU" >}}
 

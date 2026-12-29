@@ -22,19 +22,19 @@ reglink = ""
 +++
 
 
-### Speakers
+## Speakers
 
 * Patricia Cruse, DataCite
 
 
-### Materials 
+## Materials 
 
 - [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vR8ec5MFjcv5z2tQeJf1UrPEYdYwkM9ml5BXoBsODQdFTB8reKpF849dXwYV07HhA/pub?start=false&loop=false&delayms=3000)
 
 {{< iframe "https://docs.google.com/presentation/d/e/2PACX-1vR8ec5MFjcv5z2tQeJf1UrPEYdYwkM9ml5BXoBsODQdFTB8reKpF849dXwYV07HhA/pubembed?start=false&loop=false&delayms=3000" >}}
 
 
-### Recording 
+## Recording 
 
 {{< youtube id="TknM8YaTl8M" title="ROR Community, Crossref LIVE18" >}}
 
