@@ -18,8 +18,10 @@
           <div class="row">
                                                     
             <div class="col-md-9" id="event-listing"> 
+            
+                   {{ partial "toc.html" . }}
 
-               <h2 class="event-title">{{ .Title }}</h2> 
+               <h2>{{ .Title }}</h2> 
                            
  				{{ if isset .Params "eventtypes" }}
                 {{ if gt (len .Params.eventtypes) 0 }}
