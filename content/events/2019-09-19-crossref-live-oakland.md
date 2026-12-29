@@ -16,7 +16,7 @@ startdate = 2019-09-19
 starttime = ''
 style = 'card-plain'
 thumb = '/img/events/ror-logo-800.png'
-title = 'Crossref LIVE Oakland'
+title = 'Crossref LIVE Oakland 2019'
 website = 'https://community.crossref.org/t/crossref-live-oakland-california/1093'
 +++
 

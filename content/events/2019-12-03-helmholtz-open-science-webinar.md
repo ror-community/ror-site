@@ -16,7 +16,7 @@ startdate = 2019-12-03
 starttime = ''
 style = 'card-plain'
 thumb = '/img/events/ror-logo-800.png'
-title = 'Helmholtz Open Science Webinar'
+title = 'Helmholtz Open Science Webinar 2019'
 website = 'https://os.helmholtz.de/veranstaltungen/online-seminare/vergangene-online-seminare/#c106895'
 +++
 

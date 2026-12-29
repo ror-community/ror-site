@@ -1,5 +1,5 @@
 +++
-title = "ROR Community Meeting Dublin" 
+title = "ROR Community Meeting Dublin 2019" 
 date = "2019-09-05T16:30:37-04:00"  
 draft = "false" 
 style = "card-plain" 

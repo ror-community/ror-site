@@ -1,5 +1,5 @@
 +++
-title = "JATS-Con" 
+title = "JATS-Con 2019" 
 date = "2024-10-30T07:35:52-04:00"  
 draft = "false" 
 style = "card-plain" 

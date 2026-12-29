@@ -1,5 +1,5 @@
 +++
-title = "PIDapalooza - Finding Buried Treasures: The Quest to PIDify Affiliations in Data Pubs" 
+title = "PIDapalooza 2019 - Finding Buried Treasures: The Quest to PIDify Affiliations in Data Pubs" 
 date = "2024-09-05T17:00:20-04:00"  
 draft = "false" 
 style = "card-plain" 

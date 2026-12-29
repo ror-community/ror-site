@@ -1,5 +1,5 @@
 +++
-title = "OpenCon Cascadia - ROR Lightning Talk" 
+title = "OpenCon Cascadia 2019" 
 date = "2024-09-05T17:05:40-04:00"  
 draft = "false" 
 style = "card-plain" 
@@ -15,7 +15,7 @@ starttime = ""
 duration = ""
 location = "Portland, OR"
 recorded = ""
-description = "ROR is a community-led project to develop an open, sustainable, usable, and unique identifier for every research organization in the world. In this talk, we describe the aims of ROR, share the first prototype, and explain how the community can get involved in the next stages of the project."
+description = "ROR is a community-led project to develop an open, sustainable, usable, and unique identifier for every research organization in the world. In this lightning talk, we describe the aims of ROR, share the first prototype, and explain how the community can get involved in the next stages of the project."
 website = "https://opencon-cascadia.github.io/"
 reglink = ""
 +++

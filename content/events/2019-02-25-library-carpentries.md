@@ -1,5 +1,5 @@
 +++
-title = "Library Carpentry Community Call" 
+title = "Library Carpentry Community Call 2019" 
 date = "2024-09-05T17:43:43-04:00"  
 draft = "false" 
 style = "card-plain" 

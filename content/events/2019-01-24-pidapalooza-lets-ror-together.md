@@ -1,5 +1,5 @@
 +++
-title = "PIDapalooza - Let's ROR Together" 
+title = "PIDapalooza 2019" 
 date = "2024-09-05T16:50:35-04:00"  
 draft = "false" 
 style = "card-plain" 
@@ -15,7 +15,7 @@ starttime = ""
 duration = ""
 location = "Dublin, Ireland"
 recorded = ""
-description = "ROR is the Research Organization Registry, a community-led project to develop an open, sustainable, usable, and unique identifier for every research organization in the world. We are building open, stakeholder-governed infrastructure for research organization identifiers and their associated metadata, and we've just released a working prototype that's ready for people to use. Join us for a fun and interactive session exploring the challenges with organizational identifiers and how ROR is addressing them."
+description = "ROR is the Research Organization Registry, a community-led project to develop an open, sustainable, usable, and unique identifier for every research organization in the world. We are building open, stakeholder-governed infrastructure for research organization identifiers and their associated metadata, and we've just released a working prototype that's ready for people to use. Join us for a fun and interactive session exploring the challenges with organizational identifiers and how ROR is addressing them. Let's ROR together!"
 reglink = ""
 +++
 

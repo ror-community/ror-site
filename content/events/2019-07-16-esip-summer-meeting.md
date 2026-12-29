@@ -6,7 +6,7 @@ banner = "/img/banners/ROR_Banner-grey.jpg"
 thumb = "/img/events/ror-logo-800.png" 
 images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
-title = "ESIP Summer Meeting" 
+title = "ESIP Summer Meeting 2019" 
 eventtypes = ["Conferences"]
 eventarchives = ["2019"]
 startdate = 2019-07-16
@@ -15,7 +15,7 @@ starttime = ""
 duration = ""
 location = "Tacoma, WA"
 recorded = ""
-description = "At the summer meeting of the Earth Science Information Partners (ESIP), Daniella Lowenberg and Ted Habermann explain Dryad's initiative to improve dataset affiliations using ROR."
+description = "At the summer meeting of Earth Science Information Partners (ESIP), Daniella Lowenberg and Ted Habermann explain Dryad's initiative to improve dataset affiliations using ROR."
 website = "https://2019esipsummermeeting.sched.com/"
 reglink = ""
 +++
