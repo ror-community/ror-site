@@ -30,21 +30,21 @@ reglink = ""
 
 ---
 
-## Recording 
+## Recordings 
 
-## Open Access Monitor Germany
+### Open Access Monitor Germany
 
 {{< youtube id="JPDWHQSNfJY" >}}
 
-## ChronosHub
+### ChronosHub
 
 {{< youtube id="ZdO0TV3oNNM" >}}
 
-## Crossref
+### Crossref
 
 {{< youtube id="wBBMM_2M1X8" >}}
 
-## Appetence 
+### Appetence 
 
 {{< youtube id="MzfeUJwtDBg" >}}
 
