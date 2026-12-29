@@ -9,6 +9,7 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Annual Meeting"]
 eventarchives = ["2026"]
+eventtags = [""]
 startdate = 2026-02-04
 enddate = []
 starttime = "4pm UTC"

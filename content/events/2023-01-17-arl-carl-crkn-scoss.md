@@ -9,6 +9,7 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Webinars"]
 eventarchives = ["2023"]
+eventtags = [""]
 startdate = 2023-01-17
 enddate = []
 starttime = ""

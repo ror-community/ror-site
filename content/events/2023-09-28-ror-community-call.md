@@ -9,6 +9,7 @@ images = ['/img/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Community Calls"]
 eventarchives = ["2023"]
+eventtags = [""]
 startdate = 2023-09-28
 enddate = []
 starttime = "3pm UTC"

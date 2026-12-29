@@ -9,6 +9,7 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Workshops"]
 eventarchives = ["2024"]
+eventtags = [""]
 startdate = 2024-07-23
 enddate = 2024-07-26
 starttime = "3pm UTC"
@@ -26,13 +27,13 @@ Recordings of the course are only available to course registrants, but the cours
 
 - [Course notes](https://docs.google.com/document/d/1vzJm84qikdQG6bqaUh3iqHuW6sIg8T6QAd5giwaVZxw/edit?usp=sharing)
 
-### [Slides	ROR](https://docs.google.com/presentation/d/e/2PACX-1vRsk7twt8FmUdGuXc0TjtJCY9ErU5gB9hVghJniOfJRlWb2SZU_Ovl_ZbLe5EgwLNivDrPYuXvGJMhr/pub?start=false&loop=false&delayms=3000)
+## [Slides	ROR](https://docs.google.com/presentation/d/e/2PACX-1vRsk7twt8FmUdGuXc0TjtJCY9ErU5gB9hVghJniOfJRlWb2SZU_Ovl_ZbLe5EgwLNivDrPYuXvGJMhr/pub?start=false&loop=false&delayms=3000)
 
 {{< iframe "https://docs.google.com/presentation/d/e/2PACX-1vRsk7twt8FmUdGuXc0TjtJCY9ErU5gB9hVghJniOfJRlWb2SZU_Ovl_ZbLe5EgwLNivDrPYuXvGJMhr/pubembed?start=false&loop=false&delayms=3000" >}} 
 
-### [Slides	Crossref](https://docs.google.com/presentation/d/1RVrG9BoM_xzfjfCEHQkyVKvEBxE8e-xjjEAtBKMr8xI/edit?usp=sharing) (not available as embedded presentation) 
+## [Slides	Crossref](https://docs.google.com/presentation/d/1RVrG9BoM_xzfjfCEHQkyVKvEBxE8e-xjjEAtBKMr8xI/edit?usp=sharing) (not available as embedded presentation) 
 
-### [Slides	DataCite](https://docs.google.com/presentation/d/e/2PACX-1vRSn5PXh9jC_r5MzDjVjuRav67QCTuSP8tIAWUscYR6jvGvinYTEDbbgIUM7FwqDzEp5XQgW3KRGhPW/pub?start=false&loop=false&delayms=3000)
+## [Slides	DataCite](https://docs.google.com/presentation/d/e/2PACX-1vRSn5PXh9jC_r5MzDjVjuRav67QCTuSP8tIAWUscYR6jvGvinYTEDbbgIUM7FwqDzEp5XQgW3KRGhPW/pub?start=false&loop=false&delayms=3000)
 
 {{< iframe "https://docs.google.com/presentation/d/e/2PACX-1vRSn5PXh9jC_r5MzDjVjuRav67QCTuSP8tIAWUscYR6jvGvinYTEDbbgIUM7FwqDzEp5XQgW3KRGhPW/embed?start=false&loop=false&delayms=3000" >}} 
 

@@ -9,24 +9,17 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Annual Meeting"]
 eventarchives = ["2027"]
+eventtags = [""]
 startdate = 2027-02-04
 enddate = []
 starttime = "3pm UTC"
 duration = "1 hour"
 location = "Online"
 recorded = "Yes"
-description = "In the first Community Showcase, best for attendees in Europe / Africa / Americas, we devote an hour to hearing in-depth talks from featured ROR integrators about how and why they're using ROR."
+description = "In the first Community Showcase, best for attendees in Europe / Africa / Americas, we devote an hour to hearing in-depth talks from featured ROR integrators about how and why they're using ROR. Speakers include Anton Heimann, [Aries Systems](https://www.ariessys.com/); Colin Adcock, [American Physical Society](https://www.aps.org/); and Tiago Barros, [Signals](https://research-signals.com)."
 website = ""
 reglink = "https://crossref.zoom.us/meeting/register/oJDjZEI7S2u4fQ3Tsm_2Qw"
 +++
-
-<!-- List speakers and affiliations here
-
-## Speakers
-
-* 
-
---!>
 
 <!-- Post-event content template
 

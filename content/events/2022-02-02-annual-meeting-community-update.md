@@ -9,6 +9,7 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Annual Meeting"]
 eventarchives = ["2022"]
+eventtags = [""]
 startdate = 2022-02-02
 enddate = []
 starttime = ""
@@ -29,7 +30,7 @@ reglink = ""
 
 ---
 
-## Recording 
+## Recordings 
 
 ### Open Access Monitor Germany
 

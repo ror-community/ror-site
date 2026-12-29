@@ -9,6 +9,7 @@ author = "Research Organization Registry (ROR)"
 title = "DataCite Annual Community Meeting: The Role of Funders in Building a Robust and Trustworthy Output Tracking Mechanism Using PIDs and Open Metadata" 
 eventtypes = ["Webinars"]
 eventarchives = ["2023"]
+eventtags = [""]
 startdate = 2023-10-12
 enddate = []
 starttime = ""
