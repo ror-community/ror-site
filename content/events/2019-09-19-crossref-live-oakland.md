@@ -12,6 +12,7 @@ images = ['/img/events/ror-logo-800.png']
 location = 'Oakland, CA, USA'
 recorded = 'No'
 reglink = ''
+eventtags = [""]
 startdate = 2019-09-19
 starttime = ''
 style = 'card-plain'

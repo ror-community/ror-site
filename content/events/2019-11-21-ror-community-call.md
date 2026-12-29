@@ -9,6 +9,7 @@ author = "Research Organization Registry (ROR)"
 title = "ROR Community Call November 2019" 
 eventtypes = ["Community Calls"]
 eventarchives = ["2019"]
+eventtags = [""]
 startdate = 2019-11-21
 enddate = []
 starttime = ""

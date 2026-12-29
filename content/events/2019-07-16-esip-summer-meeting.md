@@ -9,6 +9,7 @@ author = "Research Organization Registry (ROR)"
 title = "ESIP Summer Meeting 2019" 
 eventtypes = ["Conferences"]
 eventarchives = ["2019"]
+eventtags = [""]
 startdate = 2019-07-16
 enddate = 2019-07-19
 starttime = ""

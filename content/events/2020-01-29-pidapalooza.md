@@ -12,6 +12,7 @@ images = ['/img/events/ror-logo-800.png']
 location = 'Lisbon'
 recorded = ''
 reglink = ''
+eventtags = [""]
 startdate = 2020-01-29
 starttime = ''
 style = 'card-plain'
@@ -23,6 +24,6 @@ website = ''
 
 ### Materials 
 
-- [Slides from event](https://docs.google.com/presentation/d/e/2PACX-1vTGO-IPjcQ1tFLK97LrB0yc2RwrjLSEbqR8zZ8VwhJe1nHB6BcQMqik-TpKWD0YzpKFWhH1Fo7BD3mY/pub?start=false&loop=false&delayms=3000)
+- [Slides from event](https://doi.org/10.5281/zenodo.3677556)
 
 {{< iframe "https://docs.google.com/presentation/d/e/2PACX-1vTGO-IPjcQ1tFLK97LrB0yc2RwrjLSEbqR8zZ8VwhJe1nHB6BcQMqik-TpKWD0YzpKFWhH1Fo7BD3mY/pubembed?start=false&loop=false&delayms=3000" >}}

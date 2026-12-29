@@ -9,6 +9,7 @@ author = "Research Organization Registry (ROR)"
 title = "Datacite Open Hours July 2024" 
 eventtypes = ["Webinars"]
 eventarchives = ["2024"]
+eventtags = [""]
 startdate = 2024-07-17
 enddate = []
 starttime = ""

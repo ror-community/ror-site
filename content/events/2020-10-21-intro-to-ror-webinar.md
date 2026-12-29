@@ -12,6 +12,7 @@ images = ['/img/events/ror-logo-800.png']
 location = 'Online'
 recorded = ''
 reglink = ''
+eventtags = [""]
 startdate = 2020-10-21
 starttime = ''
 style = 'card-plain'
@@ -19,3 +20,6 @@ thumb = '/img/events/ror-logo-800.png'
 title = 'Intro to ROR webinar'
 website = ''
 +++
+
+
+https://doi.org/10.6084/m9.figshare.13129694

@@ -9,6 +9,7 @@ author = "Research Organization Registry (ROR)"
 title = "KIM Workshop: Datenkuratierung, Entwicklung eines Metadatenschemas & Abfragemöglichkeiten für ROR-IDs" 
 eventtypes = ["Workshops"]
 eventarchives = ["2021"]
+eventtags = [""]
 startdate = 2021-04-26
 enddate = []
 starttime = ""

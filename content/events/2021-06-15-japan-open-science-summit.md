@@ -1,5 +1,5 @@
 +++
-title = "Japan Open Science Summit (JOSS) " 
+title = "Japan Open Science Summit (JOSS) 2021" 
 date = "2026-02-11T09:15:34-05:00"  
 draft = "false" 
 style = "card-plain" 
@@ -9,6 +9,7 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Conferences"]
 eventarchives = ["2021"]
+eventtags = [""]
 startdate = 2021-06-15
 enddate = []
 starttime = ""

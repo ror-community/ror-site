@@ -12,6 +12,7 @@ images = ['/img/events/ror-logo-800.png']
 location = 'Online'
 recorded = ''
 reglink = ''
+eventtags = [""]
 startdate = 2020-12-02
 starttime = ''
 style = 'card-plain'

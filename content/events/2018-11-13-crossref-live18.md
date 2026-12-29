@@ -9,6 +9,7 @@ author = "Research Organization Registry (ROR)"
 title = "Crossref LIVE18" 
 eventtypes = ["Conferences"]
 eventarchives = ["2018"]
+eventtags = [""]
 startdate = 2018-11-13
 enddate = 2018-11-14
 starttime = ""

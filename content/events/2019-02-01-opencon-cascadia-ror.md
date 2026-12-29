@@ -9,6 +9,7 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Conferences"]
 eventarchives = ["2019"]
+eventtags = [""]
 startdate = 2019-02-01
 enddate = []
 starttime = ""

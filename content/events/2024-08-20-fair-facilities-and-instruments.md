@@ -9,6 +9,7 @@ images = ['/img/events/ror-logo-800.png']
 author = "Research Organization Registry (ROR)" 
 eventtypes = ["Workshops"]
 eventarchives = ["2024"]
+eventtags = [""]
 startdate = 2024-08-20
 enddate = 2024-08-22
 starttime = ""
