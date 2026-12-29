@@ -2,7 +2,7 @@
 author = 'Research Organization Registry (ROR)'
 banner = '/img/banners/ROR_Banner-grey.jpg'
 date = '2026-03-31'
-description = 'In this webinar, Maria Gould introduces the Research Organization Registry (ROR), an open, community-led registry of persistent identifiers and metadata for research organization affiliations.'
+description = 'In this April 2020 webinar, Maria Gould introduces the Research Organization Registry (ROR), an open, community-led registry of persistent identifiers and metadata for research organization affiliations.'
 draft = false
 duration = ''
 enddate = ''
@@ -17,10 +17,9 @@ startdate = 2020-04-29
 starttime = ''
 style = 'card-plain'
 thumb = '/img/events/ror-logo-800.png'
-title = 'Intro to ROR webinar'
+title = 'Introduction to ROR'
 website = ''
 +++
-
 
 ## Materials 
 
