@@ -3,7 +3,7 @@
 
   {{ partial "head.html" . }}
 
-  <body class='{{ .Section }}'>
+  <body class="{{ .Section }}">
     <div class="wrapper" id="all">
       <header>
         {{ partial "nav.html" . }}
@@ -18,8 +18,6 @@
           <div class="row">
                                                     
             <div class="col-md-9" id="event-listing"> 
-
-       {{ partial "toc.html" . }}
 
                <h2 class="event-title">{{ .Title }}</h2> 
                            
