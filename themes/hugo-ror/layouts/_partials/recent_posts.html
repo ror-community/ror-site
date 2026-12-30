@@ -15,15 +15,16 @@
                     
                     {{ $posts := .Paginate (where .Site.RegularPages "Section" "blog") }}
                     {{ range first 3 $posts.Pages }}
-                    <div class="col-md-4 col-sm-6 news-item">
+                    <div class="col-md-12 news-item">
                         <div class="box-image-text blog">
-                            <div class="top">
+                            <div class="row">
+                            <div class="top col-sm-4">
                                 {{- $thumb := cond (isset .Params "thumb") .Params.thumb "/img/banners/ROR_Banner-green.jpg" -}}
                                 {{- $img := partialCached "vercel-img.html" $thumb $thumb -}}
                                 {{- if $img.ok }}
-                                {{- /* Fitted (object-fit: contain) in a 220px-tall box in a col-md-4
-                                  col-sm-6 column (_recent-posts.scss). */}}
-                                <div class="image">
+                                {{- /* Fitted (object-fit: contain) in a 220px-tall box in a col-sm-4
+                                  column (_recent-posts.scss). */}}
+                                <div class="image img-raised">
                                     <img src="{{ $thumb }}" srcset="{{ $img.srcset }}" sizes="{{ partial "box-img-sizes.html" (dict "img" $img "fit" "contain" "height" 220 "boxes" (slice 350 290 210 240)) }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" loading="lazy" decoding="async">
                                 </div>
                                 {{- else }}
@@ -32,16 +33,13 @@
                                 {{- end }}
                             </div>
 
-                            <div class="content">                                
+                            <div class="content col-sm-8">
                                 <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
                                 <p class="intro">{{ if .Params.description }}{{ .Params.description }}{{ else }}{{ .Summary | plainify | safeHTML }}{{ end }}</p>
 
        {{ partial "authors-date.html" . }}
-       
-        <p class="read-more">
-        <a href="{{ .RelPermalink }}" class="btn btn-sm btn-round orange">Continue reading</a>
-        </p>
 
+                            </div>
                             </div>
                         </div>
                         <!-- /.box-image-text -->
@@ -51,7 +49,7 @@
 
                 </div>
                 <p class="view-all">
-                    <a href="/blog" class="btn btn-sm btn-round purple">View all blog posts</a>
+                    <a href="/blog" class="btn btn-lg btn-round purple">View all blog posts</a>
                 </p>
                 <!-- /.row -->
 
