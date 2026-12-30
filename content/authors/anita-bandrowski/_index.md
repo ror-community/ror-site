@@ -8,6 +8,7 @@ rorname = "University of California, San Diego"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Anita Bandrowski is a member of the ROR Community."
 bio = ""
 
 +++ 

@@ -8,6 +8,7 @@ ror = "https://ror.org/04danrt76"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Jim Riley is a member of the ROR Community."
 bio = ""
 
 +++ 

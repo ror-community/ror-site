@@ -8,6 +8,7 @@ ror = "https://ror.org/00dyx6f45"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Toby Steiner is a member of the ROR Community."
 bio = ""
 +++ 
 

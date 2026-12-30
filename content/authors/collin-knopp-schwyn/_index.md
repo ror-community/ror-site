@@ -8,6 +8,7 @@ ror = "https://ror.org/02twcfp32"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Collin Knopp-Schwyn is a member of the ROR Community."
 bio = ""
 +++ 
 

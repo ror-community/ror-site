@@ -8,6 +8,7 @@ ror = "https://ror.org/027xymc69"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Carole Melzac is a member of the ROR Community."
 bio = ""
 +++ 
 

@@ -8,6 +8,7 @@ rorname = "DataCite"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Gabriela Mejias is a member of the ROR Community."
 bio = ""
 
 +++ 

@@ -8,6 +8,7 @@ rorname = "Metadata Game Changers"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Ted Habermann is a member of the ROR Community."
 bio = ""
 
 +++ 

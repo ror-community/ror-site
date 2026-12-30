@@ -8,6 +8,7 @@ ror = "https://ror.org/00snbrd52"
 link = ""
 team = "false"
 jobtitle = "Data Management and Data Curation Fellow"
+description = "Peyton Tvrdy is a member of the ROR Community."
 bio = ""
 
 +++ 
