@@ -2,6 +2,7 @@
 title = "Terms of Use"
 draft = false
 date = "2021-07-26"
+description = "ROR terms of use: ROR IDs and metadata are CC0 with no restrictions, website content is licensed CC BY 4.0, and code is available under the MIT License."
 banner = "/img/banners/ROR_Banner-grey.jpg"
 aliases = ["/terms"]
 +++
