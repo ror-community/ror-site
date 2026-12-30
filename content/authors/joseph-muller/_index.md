@@ -8,6 +8,7 @@ ror = "https://ror.org/02mb95055"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Joseph Muller is a member of the ROR Community."
 bio = ""
 
 +++ 

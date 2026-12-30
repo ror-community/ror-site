@@ -8,6 +8,7 @@ rorname = "ORCID"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Paula Demain is a member of the ROR Community."
 bio = ""
 
 +++ 

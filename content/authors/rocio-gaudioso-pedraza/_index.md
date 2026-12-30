@@ -8,6 +8,7 @@ ror = "https://ror.org/02twcfp32"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Rocio Gaudioso Pedraza is a member of the ROR Community."
 bio = ""
 +++ 
 

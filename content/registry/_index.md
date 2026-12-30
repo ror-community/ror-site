@@ -2,6 +2,7 @@
 title = "Registry"
 draft = false
 date = "2022-07-21"
+description = "How the ROR registry works: request additions or updates, check inclusion criteria, and access open CC0 data via web search, REST API, or data dump."
 banner = "/img/banners/ROR_Banner-purple.jpg"
 aliases = [
     "/curation", "/scope"

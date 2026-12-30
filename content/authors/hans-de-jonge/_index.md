@@ -8,6 +8,7 @@ ror = "https://ror.org/04jsz6e67"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Hans de Jonge is a member of the ROR Community."
 bio = ""
 
 +++ 
