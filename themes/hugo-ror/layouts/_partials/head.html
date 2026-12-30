@@ -12,6 +12,8 @@
   <meta name="description" content="{{ .Params.Description }}" />
   {{ else if .Description }}
   <meta name="description" content="{{ .Description }}" />
+  {{ else if .Params.authortype }}
+  <meta name="description" content="{{ .Title }} is a mamber of the ROR community." />
   {{ else }}
   <meta name="description" content="{{ .Site.Params.Description }}" />
   {{ end }}
