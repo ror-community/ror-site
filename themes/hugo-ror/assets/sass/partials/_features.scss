@@ -1,6 +1,6 @@
 #homepage-features {
 
-    padding: 70px 0 30px 0!important;
+    padding: 40px 0 30px 0!important;
 
     .feature {
         padding-bottom: 40px;
@@ -13,6 +13,7 @@
             background-position:center;
             position: relative;
             overflow: hidden;
+
             /* <img> from homepage_features.html, cropped to the 2:1 box. */
             img {
                 position: absolute;
@@ -23,6 +24,8 @@
                 max-width: none;
                 object-fit: cover;
                 object-position: center;
+                border: 1px solid grey; 
+                border-radius: inherit;
             }
         }
         .btn {
