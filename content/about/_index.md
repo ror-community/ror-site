@@ -2,6 +2,7 @@
 title = "About"
 draft = false
 author = "Research Organization Registry (ROR)"
+description = "Learn about ROR, the community-led registry of open persistent identifiers for research organizations: what it does and how Crossref, DataCite, and California Digital Library govern and fund it." 
 date = "2017-08-16"
 banner = "/img/banners/ROR_Banner-orange.jpg"
 aliases = [

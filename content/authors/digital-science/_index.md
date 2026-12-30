@@ -8,6 +8,7 @@ ror = "https://ror.org/02ktfc112"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Digital Science is a member of the ROR Community."
 bio = ""
 
 +++ 

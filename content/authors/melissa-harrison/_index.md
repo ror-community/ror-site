@@ -8,6 +8,7 @@ ror = "https://ror.org/02catss52"
 link = ""
 team = "false"
 jobtitle = ""
+description = "Melissa Harrison is a member of the ROR Community."
 bio = ""
 
 +++ 
