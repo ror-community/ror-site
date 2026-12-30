@@ -82,7 +82,7 @@ enableGitInfo = true
 
 [params.recent_posts]
     enable = true
-    title = "News and Updates"
+    title = "Recent blog posts"
 
 [taxonomies]
   category = 'categories'
