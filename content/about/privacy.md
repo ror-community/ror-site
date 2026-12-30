@@ -2,6 +2,7 @@
 title = "Privacy Policy"
 draft = false
 date = "2020-04-07"
+description = "Read ROR’s privacy policy to learn what information we collect, how we use and protect it, and how to unsubscribe or ask for your email to be removed." 
 banner = "/img/banners/ROR_Banner-grey.jpg"
 aliases = ["/privacy"]
 +++

@@ -2,6 +2,7 @@
 title = "Community"
 draft = false
 date = "2022-01-21"
+description = "Join the ROR community: forums, free events, case studies, who's using ROR, and ways to give feedback."
 banner = "/img/banners/ROR_Banner-pink.jpg"
 aliases = [
     "/integrations",
