@@ -1,7 +1,7 @@
 {{ if isset .Site.Params "get_involved" }}
 {{ if .Site.Params.get_involved.enable }}
 {{ if gt (len hugo.Data.get_involved) 0 }}
-<section class="section" data-background-color="green">
+<section class="section section-get-involved" data-background-color="green">
   <div class="container">
 	<div class="row justify-content-between no-gutters ml-auto mr-auto text-center">
 		{{ range sort hugo.Data.get_involved }}
