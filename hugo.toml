@@ -69,7 +69,10 @@ enableGitInfo = true
     enable = false 
 
 [params.homepage_features]
-    enable = true
+    enable = false
+
+[params.use_cases]
+    enable = true    
 
 [params.curation]
     enable = true  

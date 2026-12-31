@@ -1,0 +1,35 @@
+{{ if isset .Site.Params "use_cases" }}
+{{ if .Site.Params.use_cases.enable }}
+{{ if gt (len hugo.Data.use_cases) 0 }}
+<section id='use_cases' class="section bar background-white section-use-cases" role="main">
+    <div class="container">
+                <div class="heading text-center">
+                    <h2>ROR is for people and organizations who ...</h2>
+                </div>
+        {{- /* Three per row; a short last row is centered. */}}
+        <div class="row justify-content-center">
+            {{- range sort hugo.Data.use_cases "weight" }}
+            <div class="col-md-4 d-flex">
+                <div class="card">
+                    <div class="info">
+                        <div class="icon icon-circle">
+                            {{- if strings.HasPrefix .icon "fa-" }}
+                            <i class="fa-solid {{ .icon }}" aria-hidden="true"></i>
+                            {{- else }}
+                            {{- $img := partialCached "vercel-img.html" .icon .icon }}
+                            <img src="{{ .icon }}"{{ if $img.ok }} srcset="{{ $img.srcset }}" sizes="160px" width="{{ $img.width }}" height="{{ $img.height }}"{{ end }} alt="" loading="lazy" decoding="async">
+                            {{- end }}
+                        </div>
+                        <h3 class="info-title">{{ .title }}</h3>
+                        <p>{{ .text }}</p>
+                        <p><a href="{{ .button_url }}" class="btn btn-sm btn-round orange">{{ .button_text }}</a></p>
+                    </div>
+                </div>
+            </div>
+            {{- end }}
+        </div>
+    </div>
+</section>
+{{ end }}
+{{ end }}
+{{ end }}
