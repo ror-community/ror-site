@@ -56,9 +56,9 @@ enableGitInfo = true
     tags = true
     archives = true
 
-[params.carousel]
-    enable = false
-
+[params.get_involved]
+    enable = true
+    
 [params.landingbanner]
   enable = true
     image = "/img/ROR_Lions_Banner.jpg"
