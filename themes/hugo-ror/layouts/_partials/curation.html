@@ -5,7 +5,7 @@
   <div class="container">
 	<div class="row justify-content-between no-gutters ml-auto mr-auto text-center">
 		{{ range sort hugo.Data.curation }}
-		<div class="col-md-12 col-md">
+		<div class="col-md-6 col-md">
 		<h3>{{ .title }}</h3>
 			 <a{{ if .rel }} rel='{{.rel}}'{{ end }} href='{{ .link }}' target='_blank' class='btn btn-lg btn-round purple' >{{ .link_text }}
 			</a>
