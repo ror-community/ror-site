@@ -1,3 +1,4 @@
-icon: "fa-brands fa-bluesky"
-title: "Bluesky"
-link: "https://bsky.app/profile/ror.org"
+icon: "fa-brands fa-mastodon"
+title: "Mastodon"
+rel: "me"
+link: "https://mastodon.social/@ResearchOrgs"
