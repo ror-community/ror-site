@@ -2363,6 +2363,7 @@ body {
     font-size: 1em;
     border-radius: .25rem;
     padding: 15px 48px;
+    margin: 0 0 30px 0;
 }
 .btn-group-lg>.btn-simple.btn, .btn-lg.btn-simple {
     padding: 14px 47px;
@@ -7211,6 +7212,10 @@ line-height: 1.2em;
 margin-bottom: 0;
 }
 
+.feature-title { 
+text-align: center; 
+}
+
 .feature-button, .feature-button:first-child {
 font-family: "AH-Bold", "AH-Regular", Helvetica, Arial, sans-serif;
 font-size: 1.3rem;
@@ -7219,15 +7224,24 @@ line-height: 2.5rem;
 
 .feature-text {
 font-size: 1.2rem;
+margin-top: 1rem;
 }
 
 .section-landing-banner { 
-height: 11em!important;
+height: 4em!important;
+}
+
+.section-blurb {
+padding: 30px 0;
+}
+
+.section-search {
+padding: 30px 0;
 }
 
 .rorcount { 
 font-family: monospace;
-font-weight: bold;
+font-weight: regular;
 }
 
 /* jumbotron */ 
