@@ -7430,3 +7430,42 @@ code {
 div.col-md-3 div.card.card-plain h2.card-title { 
 font-size: 1.75rem;
 }
+
+/* use cases */
+
+
+
+#use_cases .info .icon.icon-circle {
+    --circle-size: 160px;          /* change to resize circle and icon */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    flex: 0 0 auto;                /* stops the circle from being squashed */
+    width: var(--circle-size);
+    height: var(--circle-size);
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+#use_cases .info .icon.icon-circle > i.fa-solid {
+    display: block;
+    margin: 0;
+    padding: 0;
+    width: 1.25em;                 /* room for the widest standard icons */
+    height: 1em;
+    font-size: calc(var(--circle-size) * 0.55);
+    line-height: 1;
+    text-align: center;
+    color: #505759 !important;
+    background: none !important;
+    transform: none;
+    position: static;
+}
+
+#use_cases .info .icon.icon-circle > i.fa-solid::before {
+    color: #505759 !important;
+}

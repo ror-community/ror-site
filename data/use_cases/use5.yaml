@@ -1,6 +1,6 @@
 weight: 5
-title: "Track research"
-icon: ""
-text: "Data scientists and analysts who track research, assess research and funding impact, or collect business or research intelligence"
+title: "Analyze research"
+icon: "fa-chart-line"
+text: "Data scientists and analysts who track research outputs, collect research intelligence, detect research trends, or assess research impact"
 button_text: "Tell me about using ROR to track and analyze research"
 button_url: ""

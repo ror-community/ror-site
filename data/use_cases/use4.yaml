@@ -1,6 +1,6 @@
 weight: 4
 title: "Preserve research"
-icon: ""
+icon: "fa-database"
 text: "Metadata professionals who maintain data repositories, disciplinary repositories, generalist repositories, or institutional repositories"
 button_text: "Tell me about using ROR in repository workflows"
 button_url: ""
