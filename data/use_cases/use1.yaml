@@ -1,7 +1,7 @@
 weight: 1
-title: "Build research systems"
+title: "Build systems"
 icon: ""
-text: "Developers and product managers for publishing systems, discovery systems, repository systems, and scholarly infrastructure"
-button_text: "Tell me about using ROR in research systems"
-button_url: "/about"
+text: "Developers and product managers for publishing systems, repository systems, discovery systems, or scholarly infrastructure"
+button_text: "Tell me about integrating ROR into research systems"
+button_url: ""
 

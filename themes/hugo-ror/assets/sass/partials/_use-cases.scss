@@ -19,23 +19,12 @@
 
     .info-title {
         font-size: 1.4rem;
-
-        a {
-            color: inherit;
-
-            /* Makes the whole card clickable. */
-            &::after {
-                content: "";
-                position: absolute;
-                inset: 0;
-            }
-        }
+        display: flex;
     }
 
     p { padding: 0 1.5rem; }
-    
-    p.use-case-btn {
-    	margin-left: 50px;
-    	margin-right: 4em; 
-    }
+
 }
+
+
+
