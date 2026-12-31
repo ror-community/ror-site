@@ -55,10 +55,7 @@ enableGitInfo = true
     categories = true
     tags = true
     archives = true
-
-[params.get_involved]
-    enable = true
-    
+   
 [params.landingbanner]
   enable = true
     image = "/img/ROR_Lions_Banner.jpg"
@@ -74,8 +71,11 @@ enableGitInfo = true
 [params.homepage_features]
     enable = true
 
-[params.testimonials]
-    enable = false
+[params.curation]
+    enable = true  
+
+[params.get_involved]
+    enable = true    
 
 [params.socials]
     enable = true
