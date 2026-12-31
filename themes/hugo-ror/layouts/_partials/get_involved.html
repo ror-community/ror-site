@@ -6,9 +6,11 @@
 	<div class="row justify-content-between no-gutters ml-auto mr-auto text-center">
 		{{ range sort hugo.Data.get_involved }}
 		<div class="col-sm-4 col-md">
+		<div class="contact-shortcode">
 		<h3>{{ .title }}</h3>
 			 <a{{ if .rel }} rel='{{.rel}}'{{ end }} href='{{ .link }}' target='_blank' class='btn btn-lg btn-round purple' >{{ .link_text }}
 			</a>
+		</div>
 		</div>
 		{{ end }}
 	</div>
