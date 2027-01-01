@@ -7433,8 +7433,6 @@ font-size: 1.75rem;
 
 /* use cases */
 
-
-
 #use_cases .info .icon.icon-circle {
     --circle-size: 160px;          /* change to resize circle and icon */
     display: flex;
@@ -7469,4 +7467,8 @@ font-size: 1.75rem;
 
 #use_cases .info .icon.icon-circle > i.fa-solid::before {
     color: inherit !important;
+}
+
+#use_cases #use-case-button {
+max-width: 80%; 
 }
