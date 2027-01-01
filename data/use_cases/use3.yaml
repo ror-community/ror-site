@@ -1,8 +1,8 @@
 weight: 3
 title: "Fund research"
-icon: "fa-hand-holding-dollar"
-icon_color: "#505759"
-button_color: "dark-grey"
+icon: "fa-money-bill-wave"
+icon_color: "#E0004D"
+button_color: "raspberry"
 text: "Research funders from government agencies, nonprofits, universities, or companies; personnel from shared research facilities"
 button_text: "Tell me about using ROR in funding and facility workflows"
 button_url: ""
