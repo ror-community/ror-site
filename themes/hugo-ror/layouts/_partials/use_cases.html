@@ -6,22 +6,23 @@
                 <div class="heading text-center">
                     <h2>ROR is for people and organizations who &hellip; </h2>
                 </div>
-        {{- /* Five cards in a single row. */}}
-        <div class="row flex-nowrap justify-content-center use-case-row">
-            {{- range first 5 (sort hugo.Data.use_cases "weight") }}
-            <div class="col d-flex">
+        {{- /* Three per row; a short last row is centered. */}}
+        <div class="row justify-content-center">
+            {{- range sort hugo.Data.use_cases "weight" }}
+            <div class="col-md-4 d-flex">
                 <div class="card">
                     <div class="info">
-                        <h3 class="info-title">{{ .title }}</h3>                   
                         <div class="icon icon-circle">
                             {{- if strings.HasPrefix .icon "fa-" }}
-                            <i class="fa-solid {{ .icon }}"{{ with .icon_color }} style="--icon-color: {{ . }};"{{ end }} aria-hidden="true"></i>
+							<i class="fa-solid {{ .icon }}"{{ with .icon_color }} style="--icon-color: {{ . }};"{{ end }} aria-hidden="true"></i>
                             {{- else }}
                             {{- $img := partialCached "vercel-img.html" .icon .icon }}
                             <img src="{{ .icon }}"{{ if $img.ok }} srcset="{{ $img.srcset }}" sizes="160px" width="{{ $img.width }}" height="{{ $img.height }}"{{ end }} alt="" loading="lazy" decoding="async">
                             {{- end }}
                         </div>
-                        <a href="{{ .button_url }}" class="btn btn-sm btn-round use-case-btn {{ .button_color }}" id="use-case-button">Tell me more</a>
+                        <h3 class="info-title">{{ .title }}</h3>
+<!--                        <p>{{ .text }}</p> -->
+                        <a href="{{ .button_url }}" class="btn btn-sm btn-round {{ .button_color }}" style="max-width:90%;">{{ .button_text }}</a>
                     </div>
                 </div>
             </div>
@@ -32,4 +33,3 @@
 {{ end }}
 {{ end }}
 {{ end }}
-
