@@ -1,6 +1,8 @@
 weight: 5
 title: "Analyze research"
 icon: "fa-chart-line"
+icon_color: "#E89005"
+button_color: "orange"
 text: "Data scientists and analysts who track research outputs, collect research intelligence, detect research trends, or assess research impact"
 button_text: "Tell me about using ROR to track and analyze research"
 button_url: ""

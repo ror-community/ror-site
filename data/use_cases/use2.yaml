@@ -1,6 +1,8 @@
 weight: 2
 title: "Publish research"
 icon: "fa-file-lines"
+icon_color: "#E0004D"
+button_color: "raspberry"
 text: "Publishers of scholarly journals, books, preprints, conference proceedings, industry research, whitepapers, or reports "
 button_text: "Tell me about using ROR in publishing workflows"
 button_url: ""

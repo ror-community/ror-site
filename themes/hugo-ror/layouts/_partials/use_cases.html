@@ -14,7 +14,7 @@
                     <div class="info">
                         <div class="icon icon-circle">
                             {{- if strings.HasPrefix .icon "fa-" }}
-                            <i class="fa-solid {{ .icon }}" aria-hidden="true"></i>
+							<i class="fa-solid {{ .icon }}"{{ with .icon_color }} style="--icon-color: {{ . }};"{{ end }} aria-hidden="true"></i>
                             {{- else }}
                             {{- $img := partialCached "vercel-img.html" .icon .icon }}
                             <img src="{{ .icon }}"{{ if $img.ok }} srcset="{{ $img.srcset }}" sizes="160px" width="{{ $img.width }}" height="{{ $img.height }}"{{ end }} alt="" loading="lazy" decoding="async">
@@ -22,7 +22,7 @@
                         </div>
                         <h3 class="info-title">{{ .title }}</h3>
 <!--                        <p>{{ .text }}</p> -->
-                        <a href="{{ .button_url }}" class="btn btn-sm btn-round orange" style="max-width:90%;">{{ .button_text }}</a>
+                        <a href="{{ .button_url }}" class="btn btn-sm btn-round {{ .button_color }}" style="max-width:90%;">{{ .button_text }}</a>
                     </div>
                 </div>
             </div>
@@ -33,3 +33,4 @@
 {{ end }}
 {{ end }}
 {{ end }}
+

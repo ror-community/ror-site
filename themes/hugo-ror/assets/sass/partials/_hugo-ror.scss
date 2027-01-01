@@ -7459,13 +7459,14 @@ font-size: 1.75rem;
     height: 1em;
     font-size: calc(var(--circle-size) * 0.55);
     line-height: 1;
+    color: var(--icon-color, #000) !important;
+    -webkit-text-fill-color: var(--icon-color, #000) !important;    
     text-align: center;
-    color: #505759 !important;
     background: none !important;
     transform: none;
     position: static;
 }
 
 #use_cases .info .icon.icon-circle > i.fa-solid::before {
-    color: #505759 !important;
+    color: inherit !important;
 }
