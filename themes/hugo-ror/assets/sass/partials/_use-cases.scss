@@ -1,0 +1,30 @@
+#use-cases {
+    padding: 70px 0 30px 0 !important;
+    
+    .icon.icon-circle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #53BAA1;
+
+        i { line-height: 1; }
+
+        img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    }
+
+    .info-title {
+        font-size: 1.4rem;
+        display: flex;
+    }
+
+    p { padding: 0 1.5rem; }
+
+}
+
+
+

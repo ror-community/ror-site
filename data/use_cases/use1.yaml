@@ -1,0 +1,9 @@
+weight: 1
+title: "Build systems"
+icon: "fa-laptop-code"
+icon_color: "#520c70"
+button_color: "purple"
+text: "Developers and product managers for publishing systems, repository systems, discovery systems, or scholarly infrastructure"
+button_text: "Tell me about integrating ROR into research systems"
+button_url: ""
+

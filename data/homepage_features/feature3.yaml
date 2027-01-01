@@ -1,6 +1,6 @@
 weight: 3
-name: "Learn more about ROR"
-icon: "/img/lions-join-community.jpg"
-description: "After extensive collaborative planning with the scholarly infrastructure community, California Digital Library, Crossref, and DataCite launched ROR in 2019. ROR is the only organization identifier that is completely open, operated as a community initiative, and widely supported in core research systems."
+name: "Join the community"
+icon: "/img/ror-annual-meeting-2026-roaring.png"
+description: "ROR is community-supported open infrastructure driven by organizations and individuals from around the world. Join the community to advise on current initiatives and future directions, to attend events with demonstrations from and discussions with ROR users, and to meet and work with ROR experts and enthusiasts."
 link_text: "More"
-link_url: "/about"
+link_url: "/community"

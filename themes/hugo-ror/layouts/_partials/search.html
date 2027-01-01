@@ -12,14 +12,11 @@
                             <input id="query" name="query" aria-label="Search ROR" class="form-control" placeholder='Enter an organization name or ROR ID'>
                         </form>
                     </div>
-                    <div class="col-md-4">
-                        &nbsp;
-                    </div>
-                    <div class="col-md-7 more-search">
-                  Or go to the main <a href="/search">search page</a> to browse ROR records
-					</div>
-                </div>        
+                </div>                     
             </div>
+                    <div class="more-search">
+                  <a href="/search">Browse all {{ partial "rorcount.html" . }} active records in the ROR registry&nbsp;</a> | &nbsp;<a href="https://curation-request.ror.org"> Suggest an addition or update to ROR </a>
+					</div>               
         </div>
     </div>
 </section>

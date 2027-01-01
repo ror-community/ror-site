@@ -55,10 +55,7 @@ enableGitInfo = true
     categories = true
     tags = true
     archives = true
-
-[params.carousel]
-    enable = false
-
+   
 [params.landingbanner]
   enable = true
     image = "/img/ROR_Lions_Banner.jpg"
@@ -72,17 +69,23 @@ enableGitInfo = true
     enable = false 
 
 [params.homepage_features]
-    enable = true
-
-[params.testimonials]
     enable = false
+
+[params.use_cases]
+    enable = true    
+
+[params.curation]
+    enable = true  
+
+[params.get_involved]
+    enable = true    
 
 [params.socials]
     enable = true
 
 [params.recent_posts]
     enable = true
-    title = "News and Updates"
+    title = "Recent blog posts"
 
 [taxonomies]
   category = 'categories'

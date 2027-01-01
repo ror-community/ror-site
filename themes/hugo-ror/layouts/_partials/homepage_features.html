@@ -4,30 +4,32 @@
 <section id='homepage-features' class="section bar background-white section-features" role="main">
     <div class="container">
         <div class="row">
-            {{ range sort hugo.Data.homepage_features "weight" }}
             <div class="col-md-12">
+                <div class="row">
+            {{ range sort hugo.Data.homepage_features "weight" }}
+            <div class="col-md-4">
                 <div class="row feature">
-                    <div class="col-md-5">
+                    <div class="col-md-12">
+                        <h3 class="feature-title"><a href="{{ .link_url }}">{{ .name }}</a></h3>
+
                         {{- $img := partialCached "vercel-img.html" .icon .icon }}
                         {{- if $img.ok }}
-                        {{- /* A 2:1 cover crop in the col-md-5 box (_features.scss). */}}
-                        <div class="icon">
-                            <img src="{{ .icon }}" srcset="{{ $img.srcset }}" sizes="{{ partial "box-img-sizes.html" (dict "img" $img "fit" "cover" "ratio" 2.0 "boxes" (slice 445 370 270 510)) }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" loading="lazy" decoding="async">
+                        {{- /* A 2:1 cover crop in the col-md-12 box (_features.scss). */}}
+                        <div class="icon img-raised">
+                            <img src="{{ .icon }}" srcset="{{ $img.srcset }}" sizes="{{ partial "box-img-sizes.html" (dict "img" $img "fit" "cover" "ratio" 2.0 "boxes" (slice 360 293 270 510)) }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" loading="lazy" decoding="async">
                         </div>
                         {{- else }}
                         <div class="icon" style="background-image:url({{ .icon }});">
                         </div>
                         {{- end }}
                     </div>
-                    <div class="col-md-7">
-                        <h3>{{ .name }}</h3>
-                        <p>{{ .description }}</p>
-                        
-                        <a href="{{ .link_url }}" class="btn btn-sm btn-round orange">{{ .link_text }}</a>
+                    <div class="col-md-12">
+                        <p class="feature-text">{{ .description }}</p>
                     </div>
                 </div>
             </div>
             {{ end }}
+                </div>
         </div>
     </div>
 </section>

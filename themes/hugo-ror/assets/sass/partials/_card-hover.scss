@@ -1,0 +1,25 @@
+/* Whole-card hover. Use with: <div class="card card-hover"> */
+.card.card-hover {
+  transition: transform .4s, box-shadow .4s;
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(-.5rem);
+    box-shadow: 0 15px 35px 0 rgba(0, 0, 0, .25);
+  }
+
+  /* .info stops at 360px; fill the card so its hover works edge to edge */
+  .info {
+    max-width: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: box-shadow .4s;
+
+    &:hover,
+    &:focus-within,
+    .info-hover:hover .icon {
+      transform: none;
+    }
+  }
+}
