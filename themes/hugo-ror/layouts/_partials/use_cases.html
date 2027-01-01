@@ -12,6 +12,7 @@
             <div class="col d-flex">
                 <div class="card">
                     <div class="info">
+                        <h3 class="info-title">{{ .title }}</h3>                   
                         <div class="icon icon-circle">
                             {{- if strings.HasPrefix .icon "fa-" }}
                             <i class="fa-solid {{ .icon }}"{{ with .icon_color }} style="--icon-color: {{ . }};"{{ end }} aria-hidden="true"></i>
@@ -20,7 +21,6 @@
                             <img src="{{ .icon }}"{{ if $img.ok }} srcset="{{ $img.srcset }}" sizes="160px" width="{{ $img.width }}" height="{{ $img.height }}"{{ end }} alt="" loading="lazy" decoding="async">
                             {{- end }}
                         </div>
-                        <h3 class="info-title">{{ .title }}</h3>
                         <a href="{{ .button_url }}" class="btn btn-sm btn-round use-case-btn {{ .button_color }}" id="use-case-button">Tell me more</a>
                     </div>
                 </div>
